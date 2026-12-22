@@ -1,0 +1,2912 @@
+[
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "AK-74u"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "AUG A3"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "FFAR"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "Honey Badger (weapon)"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "ISO Hemlock"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "Kastov 545"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "Kastov 762"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "Lachmann-556"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "M13"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "M13C"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "M16"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "M4A1"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "SCAR-L"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "Tempus Razorback"
+  },
+  {
+    "game": "MWII",
+    "type": "Assault Rifles",
+    "name": "TR-76 Geist"
+  },
+  {
+    "game": "MWII",
+    "type": "Battle Rifles",
+    "name": "Cronen Squall"
+  },
+  {
+    "game": "MWII",
+    "type": "Battle Rifles",
+    "name": "FTac Recon"
+  },
+  {
+    "game": "MWII",
+    "type": "Battle Rifles",
+    "name": "G3"
+  },
+  {
+    "game": "MWII",
+    "type": "Battle Rifles",
+    "name": "M14"
+  },
+  {
+    "game": "MWII",
+    "type": "Battle Rifles",
+    "name": "SCAR-H"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "AUG (submachine gun)"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "Bizon"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "FSS Hurricane"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "ISO"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "ISO 45"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "KF5"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "MP5"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "MP7"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "P90"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "SMG5SD"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "Vaznev-9K"
+  },
+  {
+    "game": "MWII",
+    "type": "Submachine Guns",
+    "name": "Vector"
+  },
+  {
+    "game": "MWII",
+    "type": "Shotguns",
+    "name": "725"
+  },
+  {
+    "game": "MWII",
+    "type": "Shotguns",
+    "name": "Bryson 800"
+  },
+  {
+    "game": "MWII",
+    "type": "Shotguns",
+    "name": "Bryson 890"
+  },
+  {
+    "game": "MWII",
+    "type": "Shotguns",
+    "name": "KV Broadside"
+  },
+  {
+    "game": "MWII",
+    "type": "Shotguns",
+    "name": "M1014"
+  },
+  {
+    "game": "MWII",
+    "type": "Shotguns",
+    "name": "MX Guardian"
+  },
+  {
+    "game": "MWII",
+    "type": "Light Machine Guns",
+    "name": "556 Icarus"
+  },
+  {
+    "game": "MWII",
+    "type": "Light Machine Guns",
+    "name": "AUG HBAR"
+  },
+  {
+    "game": "MWII",
+    "type": "Light Machine Guns",
+    "name": "HK21"
+  },
+  {
+    "game": "MWII",
+    "type": "Light Machine Guns",
+    "name": "RAAL MG"
+  },
+  {
+    "game": "MWII",
+    "type": "Light Machine Guns",
+    "name": "RPK"
+  },
+  {
+    "game": "MWII",
+    "type": "Light Machine Guns",
+    "name": "SAKIN MG38"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "Crossbow"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "LM-S"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "M14 EBR"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "MK2 Carbine"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "MR23"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "SA-B 50"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "SP-R 208"
+  },
+  {
+    "game": "MWII",
+    "type": "Marksman Rifles",
+    "name": "Tempus Torrent"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "AW-50"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "Intervention (weapon)"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "LA-B 330"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "Lynx (weapon)"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "MCPR-300"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "SP-X 80"
+  },
+  {
+    "game": "MWII",
+    "type": "Sniper Rifles",
+    "name": "WA2000"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "9mm Daemon"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "Basilisk"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "Desert Eagle"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "G18"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "GS Magna"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "P890"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "TEC-9"
+  },
+  {
+    "game": "MWII",
+    "type": "Handguns",
+    "name": "X12"
+  },
+  {
+    "game": "MWII",
+    "type": "Launchers",
+    "name": "FGM-148 Javelin"
+  },
+  {
+    "game": "MWII",
+    "type": "Launchers",
+    "name": "PILA"
+  },
+  {
+    "game": "MWII",
+    "type": "Launchers",
+    "name": "RPG-7"
+  },
+  {
+    "game": "MWII",
+    "type": "Launchers",
+    "name": "Strela-P"
+  },
+  {
+    "game": "MWII",
+    "type": "Launchers",
+    "name": "War Machine"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Box Cutter"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Combat Knife"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Dual Kamas"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Dual Kodachis"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Ice Axe"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Riot Shield"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Shiv"
+  },
+  {
+    "game": "MWII",
+    "type": "Melee Weapons",
+    "name": "Tonfa"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "ACR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "AK-74u"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "AN-94"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "AUG A3"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Bal-27"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "F2000"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "FAMAS"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "FFAR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Holger 556"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Honey Badger (weapon)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "ISO Hemlock"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Kastov 545"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Kastov 762"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Lachmann-556"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "M13"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "M13C"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "M16"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "M4A1"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "SA-805"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "SCAR-L"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "STG-44"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "TAR-21"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Tempus Razorback"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "TR-76 Geist"
+  },
+  {
+    "game": "MWIII",
+    "type": "Assault Rifles",
+    "name": "Type 97 (assault rifle)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "BAS-B"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "Cronen Squall"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "DTIR 30-06"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "FTac Recon"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "G3"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "M14"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "MTZ-762"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "SCAR-H"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "Sidewinder (weapon)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Battle Rifles",
+    "name": "SOA Subverter"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "AMR9 (Modern Warfare III)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "AUG (submachine gun)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Bizon"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "FSS Hurricane"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "HRM-9"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "ISO"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "ISO 45"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "KF5"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "MP5"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "MP7"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "MP9"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "P90"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "RAM-9"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Skorpion EVO"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "SMG5SD"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Static-HV"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Striker 9"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Superi 46"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "UMP45"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Uzi"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Vaznev-9K"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "Vector"
+  },
+  {
+    "game": "MWIII",
+    "type": "Submachine Guns",
+    "name": "WSP Swarm"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "725"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "Bryson 800"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "Bryson 890"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "KV Broadside"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "M1014"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "MX Guardian"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "Origin 12 Shotgun"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "Remington 870 MCS"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "Riveter"
+  },
+  {
+    "game": "MWIII",
+    "type": "Shotguns",
+    "name": "SPAS-12"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "556 Icarus"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "AUG HBAR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "HAMR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "HK21"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "Kastov LSW"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "M249 SAW"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "MG36"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "PKP Pecheneg"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "QBB LSW"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "RAAL MG"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "RPK"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "SAKIN MG38"
+  },
+  {
+    "game": "MWIII",
+    "type": "Light Machine Guns",
+    "name": "TAQ Evolvere"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "ACR 6.8"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "Crossbow"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "DM56"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "Kar98k"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "KVD Enforcer"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "LM-S"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "M14 EBR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "MK2 Carbine"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "MR23"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "MTZ Interceptor"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "SA-B 50"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "SP-R 208"
+  },
+  {
+    "game": "MWIII",
+    "type": "Marksman Rifles",
+    "name": "Tempus Torrent"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "AW-50"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "Intervention (weapon)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "KATT-AMR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "KV Inhibitor"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "LA-B 330"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "Longbow"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "Lynx (weapon)"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "MCPR-300"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "MORS"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "SP-X 80"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "WA2000"
+  },
+  {
+    "game": "MWIII",
+    "type": "Sniper Rifles",
+    "name": "XRK Stalker"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "9mm Daemon"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "Basilisk"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "Desert Eagle"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "G18"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "GS Magna"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "P890"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "Renetti"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "TEC-9"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "TYR"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "WSP Stinger"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "X12"
+  },
+  {
+    "game": "MWIII",
+    "type": "Handguns",
+    "name": "X16"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "Bow"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "FGM-148 Javelin"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "PILA"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "RPG-7"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "Stormender"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "Strela-P"
+  },
+  {
+    "game": "MWIII",
+    "type": "Launchers",
+    "name": "War Machine"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Combat Knife"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Dual Kamas"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Dual Kodachis"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Gutter Knife"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Ice Axe"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Karambit Knife"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Push Dagger"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Riot Shield"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Sledgehammer"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Spear"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Sword"
+  },
+  {
+    "game": "MWIII",
+    "type": "Melee Weapons",
+    "name": "Tonfa"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "AK-74"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "AMES 85"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "AS VAL"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "AUG (rifle)"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "CR-56 AMAX"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "Cypher 091"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "FFAR"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "Goblin Mk2"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "Kilo 141"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "Krig 6"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "L85"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "Merrick 556"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "Model L"
+  },
+  {
+    "game": "BO6",
+    "type": "Assault Rifles",
+    "name": "XM4"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "C9"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "Jackal PDW"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "Kompakt 92"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "KSV"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "LC10"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "MP40"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "PP90M1"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "PPSh-41"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "Saug"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "Spectre (weapon)"
+  },
+  {
+    "game": "BO6",
+    "type": "Submachine Guns",
+    "name": "Tanto .22"
+  },
+  {
+    "game": "BO6",
+    "type": "Shotguns",
+    "name": "Maelstrom"
+  },
+  {
+    "game": "BO6",
+    "type": "Shotguns",
+    "name": "Marine SP"
+  },
+  {
+    "game": "BO6",
+    "type": "Shotguns",
+    "name": "USAS 12"
+  },
+  {
+    "game": "BO6",
+    "type": "Light Machine Guns",
+    "name": "Feng 82"
+  },
+  {
+    "game": "BO6",
+    "type": "Light Machine Guns",
+    "name": "GPMG-7"
+  },
+  {
+    "game": "BO6",
+    "type": "Light Machine Guns",
+    "name": "M249 SAW"
+  },
+  {
+    "game": "BO6",
+    "type": "Light Machine Guns",
+    "name": "PU-21"
+  },
+  {
+    "game": "BO6",
+    "type": "Light Machine Guns",
+    "name": "XMG (Black Ops 6)"
+  },
+  {
+    "game": "BO6",
+    "type": "Marksman Rifles",
+    "name": "AEK-973"
+  },
+  {
+    "game": "BO6",
+    "type": "Marksman Rifles",
+    "name": "Essex Model 07"
+  },
+  {
+    "game": "BO6",
+    "type": "Marksman Rifles",
+    "name": "FAL"
+  },
+  {
+    "game": "BO6",
+    "type": "Marksman Rifles",
+    "name": "SVU"
+  },
+  {
+    "game": "BO6",
+    "type": "Marksman Rifles",
+    "name": "SWAT 5.56"
+  },
+  {
+    "game": "BO6",
+    "type": "Marksman Rifles",
+    "name": "Tempus Torrent"
+  },
+  {
+    "game": "BO6",
+    "type": "Sniper Rifles",
+    "name": "Barrett .50cal"
+  },
+  {
+    "game": "BO6",
+    "type": "Sniper Rifles",
+    "name": "Dragunov"
+  },
+  {
+    "game": "BO6",
+    "type": "Sniper Rifles",
+    "name": "HDR"
+  },
+  {
+    "game": "BO6",
+    "type": "Sniper Rifles",
+    "name": "L118A"
+  },
+  {
+    "game": "BO6",
+    "type": "Sniper Rifles",
+    "name": "LR 7.62"
+  },
+  {
+    "game": "BO6",
+    "type": "Handguns",
+    "name": "Gravemark .357"
+  },
+  {
+    "game": "BO6",
+    "type": "Handguns",
+    "name": "Grekhova"
+  },
+  {
+    "game": "BO6",
+    "type": "Handguns",
+    "name": "Makarov (weapon)"
+  },
+  {
+    "game": "BO6",
+    "type": "Handguns",
+    "name": "Stryder .22"
+  },
+  {
+    "game": "BO6",
+    "type": "Handguns",
+    "name": "USP .45"
+  },
+  {
+    "game": "BO6",
+    "type": "Launchers",
+    "name": "FIM-92 Stinger"
+  },
+  {
+    "game": "BO6",
+    "type": "Launchers",
+    "name": "Panzerfaust (modern)"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Baseball Bat"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Bo Staff"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Chainsaw (melee weapon)"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Clawhammer"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Cleaver"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Hatchetman"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Kali Sticks"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Katana"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Knife"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Nunchucks"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Pickaxe"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Power Drill"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Prizefighters"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Sai"
+  },
+  {
+    "game": "BO6",
+    "type": "Melee Weapons",
+    "name": "Skateboard"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "AK-27"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "AN-94"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "DS20 Mirage"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "EGRT-17"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "FAL OSW"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "FG42"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "M15 Mod 0"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "Maddox RFB"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "MK35 ISR"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "MXR-17"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "Peacekeeper Mk1"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "Voyak KT-3"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "VX Compact"
+  },
+  {
+    "game": "BO7",
+    "type": "Assault Rifles",
+    "name": "X9 Maverick"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Carbon 57"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "CBRS-3"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Dravec 45"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Gremlin"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Kogot-7"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "MPC-25"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Razor 9mm"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "REV-46"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "RK-9"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Ryden 45K"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "Sturmwolf 45"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "VMP"
+  },
+  {
+    "game": "BO7",
+    "type": "Submachine Guns",
+    "name": "VST"
+  },
+  {
+    "game": "BO7",
+    "type": "Shotguns",
+    "name": "Akita"
+  },
+  {
+    "game": "BO7",
+    "type": "Shotguns",
+    "name": "Echo 12"
+  },
+  {
+    "game": "BO7",
+    "type": "Shotguns",
+    "name": "M10 Breacher"
+  },
+  {
+    "game": "BO7",
+    "type": "Shotguns",
+    "name": "SG12"
+  },
+  {
+    "game": "BO7",
+    "type": "Light Machine Guns",
+    "name": "Mammoth (weapon)"
+  },
+  {
+    "game": "BO7",
+    "type": "Light Machine Guns",
+    "name": "MK.78"
+  },
+  {
+    "game": "BO7",
+    "type": "Light Machine Guns",
+    "name": "Sokol 545"
+  },
+  {
+    "game": "BO7",
+    "type": "Light Machine Guns",
+    "name": "XM325"
+  },
+  {
+    "game": "BO7",
+    "type": "Marksman Rifles",
+    "name": "KRS-7.62"
+  },
+  {
+    "game": "BO7",
+    "type": "Marksman Rifles",
+    "name": "M34 Novaline"
+  },
+  {
+    "game": "BO7",
+    "type": "Marksman Rifles",
+    "name": "M8A1"
+  },
+  {
+    "game": "BO7",
+    "type": "Marksman Rifles",
+    "name": "SwordFish"
+  },
+  {
+    "game": "BO7",
+    "type": "Marksman Rifles",
+    "name": "Warden 308"
+  },
+  {
+    "game": "BO7",
+    "type": "Sniper Rifles",
+    "name": "Hawker HX"
+  },
+  {
+    "game": "BO7",
+    "type": "Sniper Rifles",
+    "name": "Shadow SK"
+  },
+  {
+    "game": "BO7",
+    "type": "Sniper Rifles",
+    "name": "Strider 300"
+  },
+  {
+    "game": "BO7",
+    "type": "Sniper Rifles",
+    "name": "VS Recon"
+  },
+  {
+    "game": "BO7",
+    "type": "Sniper Rifles",
+    "name": "XR-3 Ion"
+  },
+  {
+    "game": "BO7",
+    "type": "Handguns",
+    "name": "CODA 9"
+  },
+  {
+    "game": "BO7",
+    "type": "Handguns",
+    "name": "Jäger 45"
+  },
+  {
+    "game": "BO7",
+    "type": "Handguns",
+    "name": "M1911/Black Ops"
+  },
+  {
+    "game": "BO7",
+    "type": "Handguns",
+    "name": "Velox 5.7"
+  },
+  {
+    "game": "BO7",
+    "type": "Launchers",
+    "name": "A.R.C. M1"
+  },
+  {
+    "game": "BO7",
+    "type": "Launchers",
+    "name": "AAROW 109"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Arcblade"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Axe"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Ballistic Knife"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Flatline Mk.II"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "H311-SAW"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Katana"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Knife"
+  },
+  {
+    "game": "BO7",
+    "type": "Melee Weapons",
+    "name": "Mace (weapon)"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Axion"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Cronen Osprey"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Cronen Squall"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Han 86"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Hyeon Burst"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Kastov 762"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "M4A1"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Oden"
+  },
+  {
+    "game": "MW4",
+    "type": "Assault Rifles",
+    "name": "Patriot XMR"
+  },
+  {
+    "game": "MW4",
+    "type": "Submachine Guns",
+    "name": "CSG-35"
+  },
+  {
+    "game": "MW4",
+    "type": "Submachine Guns",
+    "name": "ISO Nightshade"
+  },
+  {
+    "game": "MW4",
+    "type": "Submachine Guns",
+    "name": "MP7"
+  },
+  {
+    "game": "MW4",
+    "type": "Submachine Guns",
+    "name": "PM63"
+  },
+  {
+    "game": "MW4",
+    "type": "Submachine Guns",
+    "name": "PPSh-41"
+  },
+  {
+    "game": "MW4",
+    "type": "Submachine Guns",
+    "name": "X-58 Nyx"
+  },
+  {
+    "game": "MW4",
+    "type": "Shotguns",
+    "name": "AA-12"
+  },
+  {
+    "game": "MW4",
+    "type": "Shotguns",
+    "name": "Rezi 12"
+  },
+  {
+    "game": "MW4",
+    "type": "Shotguns",
+    "name": "Warlord (weapon)"
+  },
+  {
+    "game": "MW4",
+    "type": "Light Machine Guns",
+    "name": "APOC-338"
+  },
+  {
+    "game": "MW4",
+    "type": "Light Machine Guns",
+    "name": "FiNN LMG"
+  },
+  {
+    "game": "MW4",
+    "type": "Light Machine Guns",
+    "name": "HK421"
+  },
+  {
+    "game": "MW4",
+    "type": "Light Machine Guns",
+    "name": "Type 73"
+  },
+  {
+    "game": "MW4",
+    "type": "Marksman Rifles",
+    "name": "Mosin-Nagant"
+  },
+  {
+    "game": "MW4",
+    "type": "Marksman Rifles",
+    "name": "MR-28"
+  },
+  {
+    "game": "MW4",
+    "type": "Marksman Rifles",
+    "name": "Oris 8.6"
+  },
+  {
+    "game": "MW4",
+    "type": "Sniper Rifles",
+    "name": "Astaroth .57"
+  },
+  {
+    "game": "MW4",
+    "type": "Sniper Rifles",
+    "name": "KG-7 Vulcan"
+  },
+  {
+    "game": "MW4",
+    "type": "Sniper Rifles",
+    "name": "Lynx (weapon)"
+  },
+  {
+    "game": "MW4",
+    "type": "Handguns",
+    "name": "Desert Eagle"
+  },
+  {
+    "game": "MW4",
+    "type": "Handguns",
+    "name": "Krait P68"
+  },
+  {
+    "game": "MW4",
+    "type": "Handguns",
+    "name": "Mojave .357"
+  },
+  {
+    "game": "MW4",
+    "type": "Handguns",
+    "name": "Sang 9mm"
+  },
+  {
+    "game": "MW4",
+    "type": "Launchers",
+    "name": "FGM-148 Javelin"
+  },
+  {
+    "game": "MW4",
+    "type": "Launchers",
+    "name": "PILA"
+  },
+  {
+    "game": "MW4",
+    "type": "Launchers",
+    "name": "PM-40 Anvil"
+  },
+  {
+    "game": "MW4",
+    "type": "Launchers",
+    "name": "RPG"
+  },
+  {
+    "game": "MW4",
+    "type": "Melee Weapons",
+    "name": "Combat Knife"
+  },
+  {
+    "game": "MW4",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "MW4",
+    "type": "Melee Weapons",
+    "name": "ZLR Talonhawk"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "AK-12"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "AK-47"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "AN-94"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "AS VAL"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "CR-56 AMAX"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "FAL"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "FAMAS"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "Grau 5.56"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "Kilo 141"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "M13"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "M4A1"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "Oden"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "SCAR-H"
+  },
+  {
+    "game": "MW2019",
+    "type": "Assault Rifles",
+    "name": "TAR-21"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "AUG (submachine gun)"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "Bizon"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "ISO"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "MP5"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "MP7"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "P90"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "Skorpion EVO"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "Striker 45"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "Uzi"
+  },
+  {
+    "game": "MW2019",
+    "type": "Submachine Guns",
+    "name": "Vector"
+  },
+  {
+    "game": "MW2019",
+    "type": "Shotguns",
+    "name": "725"
+  },
+  {
+    "game": "MW2019",
+    "type": "Shotguns",
+    "name": "AA-12"
+  },
+  {
+    "game": "MW2019",
+    "type": "Shotguns",
+    "name": "Origin 12 Shotgun"
+  },
+  {
+    "game": "MW2019",
+    "type": "Shotguns",
+    "name": "R9-0 Shotgun"
+  },
+  {
+    "game": "MW2019",
+    "type": "Shotguns",
+    "name": "Remington 870 MCS"
+  },
+  {
+    "game": "MW2019",
+    "type": "Shotguns",
+    "name": "VLK Rogue"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "FiNN LMG"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "L86 LSW"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "M249 SAW"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "M91"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "MG34"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "MG36"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "PKM"
+  },
+  {
+    "game": "MW2019",
+    "type": "Light Machine Guns",
+    "name": "RAAL MG"
+  },
+  {
+    "game": "MW2019",
+    "type": "Marksman Rifles",
+    "name": "Crossbow"
+  },
+  {
+    "game": "MW2019",
+    "type": "Marksman Rifles",
+    "name": "Kar98k"
+  },
+  {
+    "game": "MW2019",
+    "type": "Marksman Rifles",
+    "name": "M14 EBR"
+  },
+  {
+    "game": "MW2019",
+    "type": "Marksman Rifles",
+    "name": "MK2 Carbine"
+  },
+  {
+    "game": "MW2019",
+    "type": "Marksman Rifles",
+    "name": "SKS"
+  },
+  {
+    "game": "MW2019",
+    "type": "Marksman Rifles",
+    "name": "SP-R 208"
+  },
+  {
+    "game": "MW2019",
+    "type": "Sniper Rifles",
+    "name": "AX-50"
+  },
+  {
+    "game": "MW2019",
+    "type": "Sniper Rifles",
+    "name": "Dragunov"
+  },
+  {
+    "game": "MW2019",
+    "type": "Sniper Rifles",
+    "name": "HDR"
+  },
+  {
+    "game": "MW2019",
+    "type": "Sniper Rifles",
+    "name": "Rytec AMR"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": ".357 Magnum"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": "Desert Eagle"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": "M19"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": "M1911/Modern Warfare"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": "Makarov (weapon)"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": "Renetti"
+  },
+  {
+    "game": "MW2019",
+    "type": "Handguns",
+    "name": "X16"
+  },
+  {
+    "game": "MW2019",
+    "type": "Launchers",
+    "name": "FGM-148 Javelin"
+  },
+  {
+    "game": "MW2019",
+    "type": "Launchers",
+    "name": "PILA"
+  },
+  {
+    "game": "MW2019",
+    "type": "Launchers",
+    "name": "RPG-7"
+  },
+  {
+    "game": "MW2019",
+    "type": "Launchers",
+    "name": "Strela-P"
+  },
+  {
+    "game": "MW2019",
+    "type": "Launchers",
+    "name": "War Machine"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Box Cutter"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Cinderblock"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Combat Knife"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Dual Kodachis"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Kali Sticks"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Knife"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Riot Shield"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Scissors"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Screwdriver"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Shiv"
+  },
+  {
+    "game": "MW2019",
+    "type": "Melee Weapons",
+    "name": "Sickle"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "AK-47"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "C58"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "EM2"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "FARA 83"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "FFAR"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "Galil"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "Groza"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "Krig 6"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "M16A1"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "Type 95"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "Vargo 52"
+  },
+  {
+    "game": "CW",
+    "type": "Assault Rifles",
+    "name": "XM4"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "AK-74u"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "APS Underwater Rifle"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "Bizon"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "Kiparis"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "KSP 45"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "LAPA"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "LC10"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "MAC-10"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "Milano 821"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "MP5"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "PPSh-41"
+  },
+  {
+    "game": "CW",
+    "type": "Submachine Guns",
+    "name": "TEC-9"
+  },
+  {
+    "game": "CW",
+    "type": "Tactical Rifles",
+    "name": "AUG (rifle)"
+  },
+  {
+    "game": "CW",
+    "type": "Tactical Rifles",
+    "name": "CARV.2"
+  },
+  {
+    "game": "CW",
+    "type": "Tactical Rifles",
+    "name": "M14"
+  },
+  {
+    "game": "CW",
+    "type": "Tactical Rifles",
+    "name": "M16"
+  },
+  {
+    "game": "CW",
+    "type": "Tactical Rifles",
+    "name": "Type 63"
+  },
+  {
+    "game": "CW",
+    "type": "Light Machine Guns",
+    "name": "Ameli"
+  },
+  {
+    "game": "CW",
+    "type": "Light Machine Guns",
+    "name": "M60"
+  },
+  {
+    "game": "CW",
+    "type": "Light Machine Guns",
+    "name": "RPD"
+  },
+  {
+    "game": "CW",
+    "type": "Light Machine Guns",
+    "name": "Stoner 63"
+  },
+  {
+    "game": "CW",
+    "type": "Sniper Rifles",
+    "name": "Barrett .50cal"
+  },
+  {
+    "game": "CW",
+    "type": "Sniper Rifles",
+    "name": "L96A1"
+  },
+  {
+    "game": "CW",
+    "type": "Sniper Rifles",
+    "name": "R700"
+  },
+  {
+    "game": "CW",
+    "type": "Sniper Rifles",
+    "name": "Swiss K31"
+  },
+  {
+    "game": "CW",
+    "type": "Sniper Rifles",
+    "name": "ZRG 20mm"
+  },
+  {
+    "game": "CW",
+    "type": "Shotguns",
+    "name": ".410 Ironhide"
+  },
+  {
+    "game": "CW",
+    "type": "Shotguns",
+    "name": "Ithaca Model 37"
+  },
+  {
+    "game": "CW",
+    "type": "Shotguns",
+    "name": "SPAS-12"
+  },
+  {
+    "game": "CW",
+    "type": "Shotguns",
+    "name": "Striker"
+  },
+  {
+    "game": "CW",
+    "type": "Launchers",
+    "name": "Cigma 2"
+  },
+  {
+    "game": "CW",
+    "type": "Launchers",
+    "name": "RPG-7"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Baseball Bat"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Cane"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Hammer and Sickle"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Knife"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Mace (weapon)"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Machete"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Sai"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Scythe (melee weapon)"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Shovel"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Sledgehammer"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Two-Headed Axe"
+  },
+  {
+    "game": "CW",
+    "type": "Melee Weapons",
+    "name": "Wakizashi"
+  },
+  {
+    "game": "CW",
+    "type": "Specials",
+    "name": "Ballistic Knife"
+  },
+  {
+    "game": "CW",
+    "type": "Specials",
+    "name": "Bow"
+  },
+  {
+    "game": "CW",
+    "type": "Specials",
+    "name": "Crossbow"
+  },
+  {
+    "game": "CW",
+    "type": "Specials",
+    "name": "Nail Gun"
+  },
+  {
+    "game": "CW",
+    "type": "Specials",
+    "name": "Thumper (weapon)"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "AS-44"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "Automaton"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "BAR"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "Cooper Carbine"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "EM1"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "F2000"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "ITRA Burst"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "KG M40"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "Nikita AVT"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "NZ-41"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "STG-44"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "Vargo 52"
+  },
+  {
+    "game": "VG",
+    "type": "Assault Rifles",
+    "name": "Volkssturmgewehr"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "Armaguerra 43"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "H4 Blixen"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "M1928"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "Marco 5"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "MP40"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "Owen Gun"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "PPSh-41"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "RA 225"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "Sten"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "Type 100"
+  },
+  {
+    "game": "VG",
+    "type": "Submachine Guns",
+    "name": "Welgun"
+  },
+  {
+    "game": "VG",
+    "type": "Shotguns",
+    "name": "Double-Barreled Shotgun"
+  },
+  {
+    "game": "VG",
+    "type": "Shotguns",
+    "name": "Einhorn Revolving"
+  },
+  {
+    "game": "VG",
+    "type": "Shotguns",
+    "name": "Gracey Auto"
+  },
+  {
+    "game": "VG",
+    "type": "Shotguns",
+    "name": "M1897 Trench Gun"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "Bren"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "DP-28"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "Lienna 57"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "MG42"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "Type 11"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "UGM-8"
+  },
+  {
+    "game": "VG",
+    "type": "Light Machine Guns",
+    "name": "Whitley"
+  },
+  {
+    "game": "VG",
+    "type": "Marksman Rifles",
+    "name": "Gewehr 43"
+  },
+  {
+    "game": "VG",
+    "type": "Marksman Rifles",
+    "name": "M1 Garand"
+  },
+  {
+    "game": "VG",
+    "type": "Marksman Rifles",
+    "name": "M1916"
+  },
+  {
+    "game": "VG",
+    "type": "Marksman Rifles",
+    "name": "SVT-40"
+  },
+  {
+    "game": "VG",
+    "type": "Sniper Rifles",
+    "name": "Arisaka"
+  },
+  {
+    "game": "VG",
+    "type": "Sniper Rifles",
+    "name": "Kar98k"
+  },
+  {
+    "game": "VG",
+    "type": "Sniper Rifles",
+    "name": "Lee-Enfield"
+  },
+  {
+    "game": "VG",
+    "type": "Sniper Rifles",
+    "name": "Mosin-Nagant"
+  },
+  {
+    "game": "VG",
+    "type": "Sniper Rifles",
+    "name": "PTRS-41"
+  },
+  {
+    "game": "VG",
+    "type": "Handguns",
+    "name": "Luger"
+  },
+  {
+    "game": "VG",
+    "type": "Handguns",
+    "name": "M1911"
+  },
+  {
+    "game": "VG",
+    "type": "Handguns",
+    "name": "Machine Pistol (WWII)"
+  },
+  {
+    "game": "VG",
+    "type": "Handguns",
+    "name": "Tokarev TT-33"
+  },
+  {
+    "game": "VG",
+    "type": "Handguns",
+    "name": "Valois Revolver"
+  },
+  {
+    "game": "VG",
+    "type": "Handguns",
+    "name": "Webley"
+  },
+  {
+    "game": "VG",
+    "type": "Launchers",
+    "name": "M1 Bazooka"
+  },
+  {
+    "game": "VG",
+    "type": "Launchers",
+    "name": "MK11 Launcher"
+  },
+  {
+    "game": "VG",
+    "type": "Launchers",
+    "name": "Panzerfaust 60"
+  },
+  {
+    "game": "VG",
+    "type": "Launchers",
+    "name": "Panzerschreck"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Cavalry Shield"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Fists"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "FS Fighting Knife"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Ice Axe"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Katana"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Push Dagger"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Sawtooth"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Skål Crusher"
+  },
+  {
+    "game": "VG",
+    "type": "Melee Weapons",
+    "name": "Sledgehammer"
+  }
+]

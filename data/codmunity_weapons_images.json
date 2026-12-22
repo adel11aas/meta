@@ -1,0 +1,2402 @@
+[
+  {
+    "name": ".50 GS",
+    "slug": "50-gs",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/50-gs",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_.50-GS_green.webp",
+    "local_image": "/weapons/mw4_50-gs.webp"
+  },
+  {
+    "name": "APOC-338",
+    "slug": "apoc-338",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/apoc-338",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_APOC-338_green.webp",
+    "local_image": "/weapons/mw4_apoc-338.webp"
+  },
+  {
+    "name": "Astaroth .57",
+    "slug": "astaroth-57",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/astaroth-57",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Astaroth-.57_green.webp",
+    "local_image": "/weapons/mw4_astaroth-57.webp"
+  },
+  {
+    "name": "Axion",
+    "slug": "axion",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/axion",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Axion_green.webp",
+    "local_image": "/weapons/mw4_axion.webp"
+  },
+  {
+    "name": "Cronen Osprey",
+    "slug": "cronen-osprey",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/cronen-osprey",
+    "image_url": "https://assets.codmunity.gg/optimized/guide-warzone-cronen-osprey-season-1-reloaded-nerf-1600x900-2f743cf81f16.webp",
+    "local_image": "/weapons/mw4_cronen-osprey.webp"
+  },
+  {
+    "name": "Cronen Squall",
+    "slug": "cronen-squall",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/cronen-squall",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Cronen-Squall_green.webp",
+    "local_image": "/weapons/mw4_cronen-squall.webp"
+  },
+  {
+    "name": "CSG-35",
+    "slug": "csg-35",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/csg-35",
+    "image_url": "https://assets.codmunity.gg/optimized/guide-warzone-csg-35-season-1-reloaded-buff-1600x900-8e4279435cb3.webp",
+    "local_image": "/weapons/mw4_csg-35.webp"
+  },
+  {
+    "name": "FiNN LMG",
+    "slug": "finn-lmg",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/finn-lmg",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_FiNN-LMG_green.webp",
+    "local_image": "/weapons/mw4_finn-lmg.webp"
+  },
+  {
+    "name": "FSS Carbon Edge 1095",
+    "slug": "fss-carbon-edge-1095",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/fss-carbon-edge-1095",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_FSS-Carbon-Edge-1095_green.webp",
+    "local_image": "/weapons/mw4_fss-carbon-edge-1095.webp"
+  },
+  {
+    "name": "Han 86",
+    "slug": "han-86",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/han-86",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_HAN-86_Green.webp",
+    "local_image": "/weapons/mw4_han-86.webp"
+  },
+  {
+    "name": "Hyeon Burst",
+    "slug": "hyeon-burst",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/hyeon-burst",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Hyeon-Burst_green.webp",
+    "local_image": "/weapons/mw4_hyeon-burst.webp"
+  },
+  {
+    "name": "JAK 12",
+    "slug": "jak-12",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/jak-12",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw4_jak-12.webp"
+  },
+  {
+    "name": "JOKR",
+    "slug": "jokr",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/jokr",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_JOKR_green.webp",
+    "local_image": "/weapons/mw4_jokr.webp"
+  },
+  {
+    "name": "Kastov 762",
+    "slug": "kastov-762",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/kastov-762",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Kastov-762_green.webp",
+    "local_image": "/weapons/mw4_kastov-762.webp"
+  },
+  {
+    "name": "KG-7 Vulcan",
+    "slug": "kg-7-vulcan",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/kg-7-vulcan",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_KG-7-Vulcan_green.webp",
+    "local_image": "/weapons/mw4_kg-7-vulcan.webp"
+  },
+  {
+    "name": "Krait P68",
+    "slug": "krait-p68",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/krait-p68",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Krait-P68_green.webp",
+    "local_image": "/weapons/mw4_krait-p68.webp"
+  },
+  {
+    "name": "M4",
+    "slug": "m4",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/m4",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_M4_green.webp",
+    "local_image": "/weapons/mw4_m4.webp"
+  },
+  {
+    "name": "MAR-9",
+    "slug": "mar-9",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/mar-9",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_MAR-9_green.webp",
+    "local_image": "/weapons/mw4_mar-9.webp"
+  },
+  {
+    "name": "Mojave .357",
+    "slug": "mojave-357",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/mojave-357",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Mojave-.357_green.webp",
+    "local_image": "/weapons/mw4_mojave-357.webp"
+  },
+  {
+    "name": "Mosin-Nagant",
+    "slug": "mosin-nagant",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/mosin-nagant",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Mosin-Nagant_green.webp",
+    "local_image": "/weapons/mw4_mosin-nagant.webp"
+  },
+  {
+    "name": "Oden",
+    "slug": "oden",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/oden",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Oden_green.webp",
+    "local_image": "/weapons/mw4_oden.webp"
+  },
+  {
+    "name": "Oris 8.6",
+    "slug": "oris-86",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/oris-86",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Oris-8.6_green.webp",
+    "local_image": "/weapons/mw4_oris-86.webp"
+  },
+  {
+    "name": "Patriot XMR",
+    "slug": "patriot-xmr",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/patriot-xmr",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Patriot-XMR_green.webp",
+    "local_image": "/weapons/mw4_patriot-xmr.webp"
+  },
+  {
+    "name": "PILA",
+    "slug": "pila",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/pila",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_PILA_green.webp",
+    "local_image": "/weapons/mw4_pila.webp"
+  },
+  {
+    "name": "PM-40 Anvil",
+    "slug": "pm-40-anvil",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/pm-40-anvil",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_PM-40-Anvil_green.webp",
+    "local_image": "/weapons/mw4_pm-40-anvil.webp"
+  },
+  {
+    "name": "PPSh-41",
+    "slug": "ppsh-41",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/ppsh-41",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_PPSh-41_green.webp",
+    "local_image": "/weapons/mw4_ppsh-41.webp"
+  },
+  {
+    "name": "Rezi 12",
+    "slug": "rezi-12",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/rezi-12",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Rezi-12_green.webp",
+    "local_image": "/weapons/mw4_rezi-12.webp"
+  },
+  {
+    "name": "RPG-8",
+    "slug": "rpg-8",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/rpg-8",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_RPG-8_green.webp",
+    "local_image": "/weapons/mw4_rpg-8.webp"
+  },
+  {
+    "name": "SANG 9mm",
+    "slug": "sang-9mm",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/sang-9mm",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_SANG-9mm_green.webp",
+    "local_image": "/weapons/mw4_sang-9mm.webp"
+  },
+  {
+    "name": "Signal 50",
+    "slug": "signal-50",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/signal-50",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Signal-50_green.webp",
+    "local_image": "/weapons/mw4_signal-50.webp"
+  },
+  {
+    "name": "Type 73",
+    "slug": "type-73",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/type-73",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Type-73_green.webp",
+    "local_image": "/weapons/mw4_type-73.webp"
+  },
+  {
+    "name": "VEL 46",
+    "slug": "vel-46",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/vel-46",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_VEL-46_green.webp",
+    "local_image": "/weapons/mw4_vel-46.webp"
+  },
+  {
+    "name": "Warlord",
+    "slug": "warlord",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/warlord",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_Warlord_green.webp",
+    "local_image": "/weapons/mw4_warlord.webp"
+  },
+  {
+    "name": "WZ.55 Striga",
+    "slug": "wz55-striga",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/wz55-striga",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_WZ.55-Striga_green.webp",
+    "local_image": "/weapons/mw4_wz55-striga.webp"
+  },
+  {
+    "name": "X-58 Nyx",
+    "slug": "x-58-nyx",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/x-58-nyx",
+    "image_url": "https://assets.codmunity.gg/optimized/MW4_X-58-Nyx_green.webp",
+    "local_image": "/weapons/mw4_x-58-nyx.webp"
+  },
+  {
+    "name": "ZLR Talonhawk",
+    "slug": "zlr-talonhawk",
+    "game": "mw4",
+    "source_url": "https://codmunity.gg/weapon/mw4/zlr-talonhawk",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw4_zlr-talonhawk.webp"
+  },
+  {
+    "name": "AMR9",
+    "slug": "amr9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/amr9",
+    "image_url": "https://assets.codmunity.gg/optimized/AMR9.webp",
+    "local_image": "/weapons/mw3_amr9.webp"
+  },
+  {
+    "name": "BAL-27",
+    "slug": "bal-27",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/bal-27",
+    "image_url": "https://assets.codmunity.gg/optimized/Bal-27.webp",
+    "local_image": "/weapons/mw3_bal-27.webp"
+  },
+  {
+    "name": "Bas-B",
+    "slug": "bas-b",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/bas-b",
+    "image_url": "https://assets.codmunity.gg/optimized/BAS-B-1.webp",
+    "local_image": "/weapons/mw3_bas-b.webp"
+  },
+  {
+    "name": "BP50",
+    "slug": "bp50",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/bp50",
+    "image_url": "https://assets.codmunity.gg/optimized/BP50.webp",
+    "local_image": "/weapons/mw3_bp50.webp"
+  },
+  {
+    "name": "Bruen Mk9",
+    "slug": "bruen-mk9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/bruen-mk9",
+    "image_url": "https://assets.codmunity.gg/optimized/Bruen-MK9-1.webp",
+    "local_image": "/weapons/mw3_bruen-mk9.webp"
+  },
+  {
+    "name": "COR-45",
+    "slug": "cor-45",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/cor-45",
+    "image_url": "https://assets.codmunity.gg/optimized/Cor-45-1.webp",
+    "local_image": "/weapons/mw3_cor-45.webp"
+  },
+  {
+    "name": "DG-56",
+    "slug": "dg-56",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/dg-56",
+    "image_url": "https://assets.codmunity.gg/optimized/DG-58.webp",
+    "local_image": "/weapons/mw3_dg-56.webp"
+  },
+  {
+    "name": "DG-58 LSW",
+    "slug": "dg-58-lsw",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/dg-58-lsw",
+    "image_url": "https://assets.codmunity.gg/optimized/DG-58-LSW-1.webp",
+    "local_image": "/weapons/mw3_dg-58-lsw.webp"
+  },
+  {
+    "name": "DM56",
+    "slug": "dm56",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/dm56",
+    "image_url": "https://assets.codmunity.gg/optimized/DM56-1.webp",
+    "local_image": "/weapons/mw3_dm56.webp"
+  },
+  {
+    "name": "DTIR 30-06",
+    "slug": "dtir-30-06",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/dtir-30-06",
+    "image_url": "https://assets.codmunity.gg/optimized/DTIR-30-06.webp",
+    "local_image": "/weapons/mw3_dtir-30-06.webp"
+  },
+  {
+    "name": "FJX Horus",
+    "slug": "fjx-horus",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/fjx-horus",
+    "image_url": "https://assets.codmunity.gg/optimized/FJX-Horus.webp",
+    "local_image": "/weapons/mw3_fjx-horus.webp"
+  },
+  {
+    "name": "FR 5.56",
+    "slug": "fr-556",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/fr-556",
+    "image_url": "https://assets.codmunity.gg/optimized/FR-5.56.webp",
+    "local_image": "/weapons/mw3_fr-556.webp"
+  },
+  {
+    "name": "Gladiator",
+    "slug": "gladiator",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/gladiator",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw3_gladiator.webp"
+  },
+  {
+    "name": "Gutter Knife",
+    "slug": "gutter-knife",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/gutter-knife",
+    "image_url": "https://assets.codmunity.gg/optimized/Gutter-Knife-1.webp",
+    "local_image": "/weapons/mw3_gutter-knife.webp"
+  },
+  {
+    "name": "Haymaker",
+    "slug": "haymaker",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/haymaker",
+    "image_url": "https://assets.codmunity.gg/optimized/Haymaker-1.webp",
+    "local_image": "/weapons/mw3_haymaker.webp"
+  },
+  {
+    "name": "Holger 26",
+    "slug": "holger-26",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/holger-26",
+    "image_url": "https://assets.codmunity.gg/optimized/Holger-26.webp",
+    "local_image": "/weapons/mw3_holger-26.webp"
+  },
+  {
+    "name": "Holger 556",
+    "slug": "holger-556",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/holger-556",
+    "image_url": "https://assets.codmunity.gg/optimized/Holger-556.webp",
+    "local_image": "/weapons/mw3_holger-556.webp"
+  },
+  {
+    "name": "HRM-9",
+    "slug": "hrm-9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/hrm-9",
+    "image_url": "https://assets.codmunity.gg/optimized/HRM-9.webp",
+    "local_image": "/weapons/mw3_hrm-9.webp"
+  },
+  {
+    "name": "Kar98k",
+    "slug": "kar98k",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/kar98k",
+    "image_url": "https://assets.codmunity.gg/optimized/Kar98k.webp",
+    "local_image": "/weapons/mw3_kar98k.webp"
+  },
+  {
+    "name": "Karambit",
+    "slug": "karambit",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/karambit",
+    "image_url": "https://assets.codmunity.gg/optimized/Karambit-1.webp",
+    "local_image": "/weapons/mw3_karambit.webp"
+  },
+  {
+    "name": "Kastov LSW",
+    "slug": "kastov-lsw",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/kastov-lsw",
+    "image_url": "https://assets.codmunity.gg/optimized/Kastov-LSW.webp",
+    "local_image": "/weapons/mw3_kastov-lsw.webp"
+  },
+  {
+    "name": "KATT-AMR",
+    "slug": "katt-amr",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/katt-amr",
+    "image_url": "https://assets.codmunity.gg/optimized/KATT-AMR-1.webp",
+    "local_image": "/weapons/mw3_katt-amr.webp"
+  },
+  {
+    "name": "KV Inhibitor",
+    "slug": "kv-inhibitor",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/kv-inhibitor",
+    "image_url": "https://assets.codmunity.gg/optimized/KV-Inhibitor-1.webp",
+    "local_image": "/weapons/mw3_kv-inhibitor.webp"
+  },
+  {
+    "name": "KVD Enforcer",
+    "slug": "kvd-enforcer",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/kvd-enforcer",
+    "image_url": "https://assets.codmunity.gg/optimized/KVD-Enforcer-1.webp",
+    "local_image": "/weapons/mw3_kvd-enforcer.webp"
+  },
+  {
+    "name": "Lockwood 680",
+    "slug": "lockwood-680",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/lockwood-680",
+    "image_url": "https://assets.codmunity.gg/optimized/Lockwood-680-1.webp",
+    "local_image": "/weapons/mw3_lockwood-680.webp"
+  },
+  {
+    "name": "Longbow",
+    "slug": "longbow",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/longbow",
+    "image_url": "https://assets.codmunity.gg/optimized/LONGBOW-1.webp",
+    "local_image": "/weapons/mw3_longbow.webp"
+  },
+  {
+    "name": "MCW",
+    "slug": "mcw",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/mcw",
+    "image_url": "https://assets.codmunity.gg/optimized/MCW.webp",
+    "local_image": "/weapons/mw3_mcw.webp"
+  },
+  {
+    "name": "MCW 6.8",
+    "slug": "mcw-68",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/mcw-68",
+    "image_url": "https://assets.codmunity.gg/optimized/MCW-6.8-1.webp",
+    "local_image": "/weapons/mw3_mcw-68.webp"
+  },
+  {
+    "name": "MORS",
+    "slug": "mors",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/mors",
+    "image_url": "https://assets.codmunity.gg/optimized/MORS.webp",
+    "local_image": "/weapons/mw3_mors.webp"
+  },
+  {
+    "name": "MTZ-556",
+    "slug": "mtz-556",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/mtz-556",
+    "image_url": "https://assets.codmunity.gg/optimized/MTZ-556.webp",
+    "local_image": "/weapons/mw3_mtz-556.webp"
+  },
+  {
+    "name": "MTZ-762",
+    "slug": "mtz-762",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/mtz-762",
+    "image_url": "https://assets.codmunity.gg/optimized/MTZ-762-1.webp",
+    "local_image": "/weapons/mw3_mtz-762.webp"
+  },
+  {
+    "name": "MTZ Interceptor",
+    "slug": "mtz-interceptor",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/mtz-interceptor",
+    "image_url": "https://assets.codmunity.gg/optimized/MTZ-Interceptor-1.webp",
+    "local_image": "/weapons/mw3_mtz-interceptor.webp"
+  },
+  {
+    "name": "Pulemyot 762",
+    "slug": "pulemyot-762",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/pulemyot-762",
+    "image_url": "https://assets.codmunity.gg/optimized/Pulyemot-1.webp",
+    "local_image": "/weapons/mw3_pulemyot-762.webp"
+  },
+  {
+    "name": "Ram-7",
+    "slug": "ram-7",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/ram-7",
+    "image_url": "https://assets.codmunity.gg/optimized/Ram-7.webp",
+    "local_image": "/weapons/mw3_ram-7.webp"
+  },
+  {
+    "name": "RAM-9",
+    "slug": "ram-9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/ram-9",
+    "image_url": "https://assets.codmunity.gg/optimized/RAM-9.webp",
+    "local_image": "/weapons/mw3_ram-9.webp"
+  },
+  {
+    "name": "Reclaimer 18",
+    "slug": "reclaimer-18",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/reclaimer-18",
+    "image_url": "https://assets.codmunity.gg/optimized/Reclaimer.webp",
+    "local_image": "/weapons/mw3_reclaimer-18.webp"
+  },
+  {
+    "name": "Renetti",
+    "slug": "renetti",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/renetti",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw3_renetti.webp"
+  },
+  {
+    "name": "RGL-80",
+    "slug": "rgl-80",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/rgl-80",
+    "image_url": "https://assets.codmunity.gg/optimized/RGL-80-1.webp",
+    "local_image": "/weapons/mw3_rgl-80.webp"
+  },
+  {
+    "name": "Rival-9",
+    "slug": "rival-9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/rival-9",
+    "image_url": "https://assets.codmunity.gg/optimized/Rival-9.webp",
+    "local_image": "/weapons/mw3_rival-9.webp"
+  },
+  {
+    "name": "Riveter",
+    "slug": "riveter",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/riveter",
+    "image_url": "https://assets.codmunity.gg/optimized/Riveter-1.webp",
+    "local_image": "/weapons/mw3_riveter.webp"
+  },
+  {
+    "name": "Sidewinder",
+    "slug": "sidewinder",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/sidewinder",
+    "image_url": "https://assets.codmunity.gg/optimized/Sidewinder-1.webp",
+    "local_image": "/weapons/mw3_sidewinder.webp"
+  },
+  {
+    "name": "Sledgehammer",
+    "slug": "sledgehammer",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/sledgehammer",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw3_sledgehammer.webp"
+  },
+  {
+    "name": "SOA Subverter",
+    "slug": "soa-subverter",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/soa-subverter",
+    "image_url": "https://assets.codmunity.gg/optimized/SOA-Subverter.webp",
+    "local_image": "/weapons/mw3_soa-subverter.webp"
+  },
+  {
+    "name": "Soulrender",
+    "slug": "soulrender",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/soulrender",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw3_soulrender.webp"
+  },
+  {
+    "name": "Spear",
+    "slug": "spear",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/spear",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw3_spear.webp"
+  },
+  {
+    "name": "Static-HV",
+    "slug": "static-hv",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/static-hv",
+    "image_url": "https://assets.codmunity.gg/optimized/Static-HV.webp",
+    "local_image": "/weapons/mw3_static-hv.webp"
+  },
+  {
+    "name": "STG44",
+    "slug": "stg44",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/stg44",
+    "image_url": "https://assets.codmunity.gg/optimized/STG44.webp",
+    "local_image": "/weapons/mw3_stg44.webp"
+  },
+  {
+    "name": "Stormender",
+    "slug": "stormender",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/stormender",
+    "image_url": "https://assets.codmunity.gg/optimized/Stormender.webp",
+    "local_image": "/weapons/mw3_stormender.webp"
+  },
+  {
+    "name": "Striker",
+    "slug": "striker",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/striker",
+    "image_url": "https://assets.codmunity.gg/optimized/Striker.webp",
+    "local_image": "/weapons/mw3_striker.webp"
+  },
+  {
+    "name": "Striker 9",
+    "slug": "striker-9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/striker-9",
+    "image_url": "https://assets.codmunity.gg/optimized/Striker-9.webp",
+    "local_image": "/weapons/mw3_striker-9.webp"
+  },
+  {
+    "name": "Superi 46",
+    "slug": "superi-46",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/superi-46",
+    "image_url": "https://assets.codmunity.gg/optimized/Superi-46.webp",
+    "local_image": "/weapons/mw3_superi-46.webp"
+  },
+  {
+    "name": "SVA 545",
+    "slug": "sva-545",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/sva-545",
+    "image_url": "https://assets.codmunity.gg/optimized/SVA-545-1.webp",
+    "local_image": "/weapons/mw3_sva-545.webp"
+  },
+  {
+    "name": "Taq Eradicator",
+    "slug": "taq-eradicator",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/taq-eradicator",
+    "image_url": "https://assets.codmunity.gg/optimized/TAQ-Eradicator.webp",
+    "local_image": "/weapons/mw3_taq-eradicator.webp"
+  },
+  {
+    "name": "TAQ Evolvere",
+    "slug": "taq-evolvere",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/taq-evolvere",
+    "image_url": "https://assets.codmunity.gg/optimized/TAQ-Evolvere.webp",
+    "local_image": "/weapons/mw3_taq-evolvere.webp"
+  },
+  {
+    "name": "Torque 35",
+    "slug": "torque-35",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/torque-35",
+    "image_url": "https://assets.codmunity.gg/optimized/Torque.webp",
+    "local_image": "/weapons/mw3_torque-35.webp"
+  },
+  {
+    "name": "TYR",
+    "slug": "tyr",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/tyr",
+    "image_url": "https://assets.codmunity.gg/optimized/TYR-1.webp",
+    "local_image": "/weapons/mw3_tyr.webp"
+  },
+  {
+    "name": "WSP-9",
+    "slug": "wsp-9",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/wsp-9",
+    "image_url": "https://assets.codmunity.gg/optimized/WSP-9.webp",
+    "local_image": "/weapons/mw3_wsp-9.webp"
+  },
+  {
+    "name": "WSP Stinger",
+    "slug": "wsp-stinger",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/wsp-stinger",
+    "image_url": "https://assets.codmunity.gg/optimized/WSP-STINGER-1.webp",
+    "local_image": "/weapons/mw3_wsp-stinger.webp"
+  },
+  {
+    "name": "XRK Stalker",
+    "slug": "xrk-stalker",
+    "game": "mw3",
+    "source_url": "https://codmunity.gg/weapon/mw3/xrk-stalker",
+    "image_url": "https://assets.codmunity.gg/optimized/XRK-Stalker.webp",
+    "local_image": "/weapons/mw3_xrk-stalker.webp"
+  },
+  {
+    "name": ".50 GS",
+    "slug": "50-gs",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/50-gs",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_50-gs.webp"
+  },
+  {
+    "name": "556 Icarus",
+    "slug": "556-icarus",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/556-icarus",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_556-icarus.webp"
+  },
+  {
+    "name": "9mm Daemon",
+    "slug": "9mm-daemon",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/9mm-daemon",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_9mm-daemon.webp"
+  },
+  {
+    "name": "Bas-P",
+    "slug": "bas-p",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/bas-p",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_bas-p.webp"
+  },
+  {
+    "name": "Basilisk",
+    "slug": "basilisk",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/basilisk",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_basilisk.webp"
+  },
+  {
+    "name": "Bryson 800",
+    "slug": "bryson-800",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/bryson-800",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_bryson-800.webp"
+  },
+  {
+    "name": "Bryson 890",
+    "slug": "bryson-890",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/bryson-890",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_bryson-890.webp"
+  },
+  {
+    "name": "Carrack .300",
+    "slug": "carrack-300",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/carrack-300",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_carrack-300.webp"
+  },
+  {
+    "name": "Chimera",
+    "slug": "chimera",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/chimera",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_chimera.webp"
+  },
+  {
+    "name": "Combat Knife",
+    "slug": "combat-knife",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/combat-knife",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_combat-knife.webp"
+  },
+  {
+    "name": "Cronen Squall",
+    "slug": "cronen-squall",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/cronen-squall",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_cronen-squall.webp"
+  },
+  {
+    "name": "Crossbow",
+    "slug": "crossbow",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/crossbow",
+    "image_url": "https://assets.codmunity.gg/optimized/Crossbow-Long-Range-Warzone-Loadout-CODMunity-5567.webp",
+    "local_image": "/weapons/mw2_crossbow.webp"
+  },
+  {
+    "name": "Dual Kamas",
+    "slug": "dual-kamas",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/dual-kamas",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_dual-kamas.webp"
+  },
+  {
+    "name": "Dual Kodachis",
+    "slug": "dual-kodachis",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/dual-kodachis",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_dual-kodachis.webp"
+  },
+  {
+    "name": "EBR-14",
+    "slug": "ebr-14",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/ebr-14",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_ebr-14.webp"
+  },
+  {
+    "name": "Expedite 12",
+    "slug": "expedite-12",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/expedite-12",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_expedite-12.webp"
+  },
+  {
+    "name": "Fennec 45",
+    "slug": "fennec-45",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/fennec-45",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_fennec-45.webp"
+  },
+  {
+    "name": "FJX Imperium",
+    "slug": "fjx-imperium",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/fjx-imperium",
+    "image_url": "https://assets.codmunity.gg/optimized/FJX-Imperium-Sniper-Warzone-Loadout-CODMunity-3615.webp",
+    "local_image": "/weapons/mw2_fjx-imperium.webp"
+  },
+  {
+    "name": "FR Avancer",
+    "slug": "fr-avancer",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/fr-avancer",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_fr-avancer.webp"
+  },
+  {
+    "name": "FSS Hurricane",
+    "slug": "fss-hurricane",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/fss-hurricane",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_fss-hurricane.webp"
+  },
+  {
+    "name": "FTAC Recon",
+    "slug": "ftac-recon",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/ftac-recon",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_ftac-recon.webp"
+  },
+  {
+    "name": "FTAC Siege",
+    "slug": "ftac-siege",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/ftac-siege",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_ftac-siege.webp"
+  },
+  {
+    "name": "GS Magna",
+    "slug": "gs-magna",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/gs-magna",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_gs-magna.webp"
+  },
+  {
+    "name": "HCR 56",
+    "slug": "hcr-56",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/hcr-56",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_hcr-56.webp"
+  },
+  {
+    "name": "ISO 45",
+    "slug": "iso-45",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/iso-45",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_iso-45.webp"
+  },
+  {
+    "name": "ISO 9mm",
+    "slug": "iso-9mm",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/iso-9mm",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_iso-9mm.webp"
+  },
+  {
+    "name": "ISO Hemlock",
+    "slug": "iso-hemlock",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/iso-hemlock",
+    "image_url": "https://assets.codmunity.gg/optimized/ISO-Hemlock-Sniper-Support-Warzone-Loadout-CODMunity-7217.webp",
+    "local_image": "/weapons/mw2_iso-hemlock.webp"
+  },
+  {
+    "name": "Jokr",
+    "slug": "jokr",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/jokr",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_jokr.webp"
+  },
+  {
+    "name": "Kastov 545",
+    "slug": "kastov-545",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/kastov-545",
+    "image_url": "https://assets.codmunity.gg/optimized/Kastov-545-Primary-Warzone-Loadout-CODMunity-6249.webp",
+    "local_image": "/weapons/mw2_kastov-545.webp"
+  },
+  {
+    "name": "Kastov-74U",
+    "slug": "kastov-74u",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/kastov-74u",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_kastov-74u.webp"
+  },
+  {
+    "name": "Kastov 762",
+    "slug": "kastov-762",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/kastov-762",
+    "image_url": "https://assets.codmunity.gg/optimized/Kastov-762-Primary-Warzone-Loadout-CODMunity-9344.webp",
+    "local_image": "/weapons/mw2_kastov-762.webp"
+  },
+  {
+    "name": "KV Broadside",
+    "slug": "kv-broadside",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/kv-broadside",
+    "image_url": "https://assets.codmunity.gg/optimized/KV-Broadside-Long-Range-Warzone-Loadout-CODMunity-3360.webp",
+    "local_image": "/weapons/mw2_kv-broadside.webp"
+  },
+  {
+    "name": "LA-B 330",
+    "slug": "la-b-330",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/la-b-330",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_la-b-330.webp"
+  },
+  {
+    "name": "Lachmann-556",
+    "slug": "lachmann-556",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lachmann-556",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_lachmann-556.webp"
+  },
+  {
+    "name": "Lachmann-762",
+    "slug": "lachmann-762",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lachmann-762",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_lachmann-762.webp"
+  },
+  {
+    "name": "Lachmann Shroud",
+    "slug": "lachmann-shroud",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lachmann-shroud",
+    "image_url": "https://assets.codmunity.gg/optimized/Lachmann-Shroud-Close-Range-Warzone-Loadout-CODMunity-6930.webp",
+    "local_image": "/weapons/mw2_lachmann-shroud.webp"
+  },
+  {
+    "name": "Lachmann Sub",
+    "slug": "lachmann-sub",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lachmann-sub",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_lachmann-sub.webp"
+  },
+  {
+    "name": "LM-S",
+    "slug": "lm-s",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lm-s",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": ""
+  },
+  {
+    "name": "Lockwood 300",
+    "slug": "lockwood-300",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lockwood-300",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_lockwood-300.webp"
+  },
+  {
+    "name": "Lockwood MK2",
+    "slug": "lockwood-mk2",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/lockwood-mk2",
+    "image_url": "https://assets.codmunity.gg/optimized/Lockwood-MK2-Close-Range-Warzone-Loadout-CODMunity-5052.webp",
+    "local_image": "/weapons/mw2_lockwood-mk2.webp"
+  },
+  {
+    "name": "M13B",
+    "slug": "m13b",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/m13b",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_m13b.webp"
+  },
+  {
+    "name": "M13C",
+    "slug": "m13c",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/m13c",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_m13c.webp"
+  },
+  {
+    "name": "M16",
+    "slug": "m16",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/m16",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_m16.webp"
+  },
+  {
+    "name": "M4",
+    "slug": "m4",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/m4",
+    "image_url": "https://assets.codmunity.gg/optimized/M4-Mid-Range-Warzone-Loadout-CODMunity-7412.webp",
+    "local_image": "/weapons/mw2_m4.webp"
+  },
+  {
+    "name": "MCPR-300",
+    "slug": "mcpr-300",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/mcpr-300",
+    "image_url": "https://assets.codmunity.gg/optimized/MCPR-300-Sniper-Warzone-Loadout-CODMunity-2330.webp",
+    "local_image": "/weapons/mw2_mcpr-300.webp"
+  },
+  {
+    "name": "Minibak",
+    "slug": "minibak",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/minibak",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_minibak.webp"
+  },
+  {
+    "name": "MX Guardian",
+    "slug": "mx-guardian",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/mx-guardian",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_mx-guardian.webp"
+  },
+  {
+    "name": "MX9",
+    "slug": "mx9",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/mx9",
+    "image_url": "https://assets.codmunity.gg/optimized/MX9-Close-Range-Warzone-Loadout-CODMunity-3882.webp",
+    "local_image": "/weapons/mw2_mx9.webp"
+  },
+  {
+    "name": "P890",
+    "slug": "p890",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/p890",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_p890.webp"
+  },
+  {
+    "name": "PDSW 528",
+    "slug": "pdsw-528",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/pdsw-528",
+    "image_url": "https://assets.codmunity.gg/optimized/PDSW-528-Close-Range-Warzone-Loadout-CODMunity-2914.webp",
+    "local_image": "/weapons/mw2_pdsw-528.webp"
+  },
+  {
+    "name": "Pickaxe",
+    "slug": "pickaxe",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/pickaxe",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_pickaxe.webp"
+  },
+  {
+    "name": "Pila",
+    "slug": "pila",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/pila",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_pila.webp"
+  },
+  {
+    "name": "RAAL MG",
+    "slug": "raal-mg",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/raal-mg",
+    "image_url": "https://assets.codmunity.gg/optimized/RAAL-MG-Long-Range-Warzone-Loadout-CODMunity-6945.webp",
+    "local_image": "/weapons/mw2_raal-mg.webp"
+  },
+  {
+    "name": "Rapp H",
+    "slug": "rapp-h",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/rapp-h",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_rapp-h.webp"
+  },
+  {
+    "name": "Riot Shield",
+    "slug": "riot-shield",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/riot-shield",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_riot-shield.webp"
+  },
+  {
+    "name": "RPG-7",
+    "slug": "rpg-7",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/rpg-7",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_rpg-7.webp"
+  },
+  {
+    "name": "RPK",
+    "slug": "rpk",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/rpk",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_rpk.webp"
+  },
+  {
+    "name": "SA-B 50",
+    "slug": "sa-b-50",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/sa-b-50",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_sa-b-50.webp"
+  },
+  {
+    "name": "Sakin MG38",
+    "slug": "sakin-mg38",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/sakin-mg38",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_sakin-mg38.webp"
+  },
+  {
+    "name": "Signal 50",
+    "slug": "signal-50",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/signal-50",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_signal-50.webp"
+  },
+  {
+    "name": "SO-14",
+    "slug": "so-14",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/so-14",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_so-14.webp"
+  },
+  {
+    "name": "SP-R 208",
+    "slug": "sp-r-208",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/sp-r-208",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_sp-r-208.webp"
+  },
+  {
+    "name": "SP-X 80",
+    "slug": "sp-x-80",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/sp-x-80",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_sp-x-80.webp"
+  },
+  {
+    "name": "STB 556",
+    "slug": "stb-556",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/stb-556",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_stb-556.webp"
+  },
+  {
+    "name": "Strela-P",
+    "slug": "strela-p",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/strela-p",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_strela-p.webp"
+  },
+  {
+    "name": "TAQ-56",
+    "slug": "taq-56",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/taq-56",
+    "image_url": "https://assets.codmunity.gg/optimized/TAQ-56-Mid-Range-Warzone-Loadout-CODMunity-8931.webp",
+    "local_image": "/weapons/mw2_taq-56.webp"
+  },
+  {
+    "name": "TAQ-M",
+    "slug": "taq-m",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/taq-m",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_taq-m.webp"
+  },
+  {
+    "name": "TAQ-V",
+    "slug": "taq-v",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/taq-v",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_taq-v.webp"
+  },
+  {
+    "name": "Tempus Razorback",
+    "slug": "tempus-razorback",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/tempus-razorback",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_tempus-razorback.webp"
+  },
+  {
+    "name": "Tempus Torrent",
+    "slug": "tempus-torrent",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/tempus-torrent",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_tempus-torrent.webp"
+  },
+  {
+    "name": "Tonfa",
+    "slug": "tonfa",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/tonfa",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_tonfa.webp"
+  },
+  {
+    "name": "TR-76 Geist",
+    "slug": "tr-76-geist",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/tr-76-geist",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_tr-76-geist.webp"
+  },
+  {
+    "name": "Vaznev-9k",
+    "slug": "vaznev-9k",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/vaznev-9k",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_vaznev-9k.webp"
+  },
+  {
+    "name": "VEL 46",
+    "slug": "vel-46",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/vel-46",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_vel-46.webp"
+  },
+  {
+    "name": "Victus XMR",
+    "slug": "victus-xmr",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/victus-xmr",
+    "image_url": "https://assets.codmunity.gg/optimized/Victus-XMR-Sniper-Warzone-Loadout-CODMunity-4292.webp",
+    "local_image": "/weapons/mw2_victus-xmr.webp"
+  },
+  {
+    "name": "X12",
+    "slug": "x12",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/x12",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_x12.webp"
+  },
+  {
+    "name": "X13 Auto",
+    "slug": "x13-auto",
+    "game": "mw2",
+    "source_url": "https://codmunity.gg/weapon/mw2/x13-auto",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/mw2_x13-auto.webp"
+  },
+  {
+    "name": "1911 Pistol",
+    "slug": "1911-pistol",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/1911-pistol",
+    "image_url": "https://assets.codmunity.gg/optimized/1911-Pistol-Zombies-Black-Ops-7-Loadout-CODMunity-5672.webp",
+    "local_image": "/weapons/bo7_1911-pistol.webp"
+  },
+  {
+    "name": "AAROW 109",
+    "slug": "aarow-109",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/aarow-109",
+    "image_url": "https://assets.codmunity.gg/optimized/AAROW-109-Green.webp",
+    "local_image": "/weapons/bo7_aarow-109.webp"
+  },
+  {
+    "name": "AK-27",
+    "slug": "ak-27",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/ak-27",
+    "image_url": "https://assets.codmunity.gg/optimized/AK-27-Green.webp",
+    "local_image": "/weapons/bo7_ak-27.webp"
+  },
+  {
+    "name": "Akita",
+    "slug": "akita",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/akita",
+    "image_url": "https://assets.codmunity.gg/optimized/Akita-Green.webp",
+    "local_image": "/weapons/bo7_akita.webp"
+  },
+  {
+    "name": "AN-94",
+    "slug": "an-94",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/an-94",
+    "image_url": "https://assets.codmunity.gg/optimized/AN-94-Zombies-Black-Ops-7-Loadout-CODMunity-8278.webp",
+    "local_image": "/weapons/bo7_an-94.webp"
+  },
+  {
+    "name": "A.R.C. M1",
+    "slug": "arc-m1",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/arc-m1",
+    "image_url": "https://assets.codmunity.gg/optimized/A.R.C.-M1-Green.webp",
+    "local_image": "/weapons/bo7_arc-m1.webp"
+  },
+  {
+    "name": "Arcblade",
+    "slug": "arcblade",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/arcblade",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_arcblade.webp"
+  },
+  {
+    "name": "Ballistic Knife",
+    "slug": "ballistic-knife",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/ballistic-knife",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_ballistic-knife.webp"
+  },
+  {
+    "name": "Carbon 57",
+    "slug": "carbon-57",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/carbon-57",
+    "image_url": "https://assets.codmunity.gg/optimized/Carbon-57-Green.webp",
+    "local_image": "/weapons/bo7_carbon-57.webp"
+  },
+  {
+    "name": "CBRS-3",
+    "slug": "cbrs-3",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/cbrs-3",
+    "image_url": "https://assets.codmunity.gg/optimized/CBRS-3.webp",
+    "local_image": "/weapons/bo7_cbrs-3.webp"
+  },
+  {
+    "name": "CODA 9",
+    "slug": "coda-9",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/coda-9",
+    "image_url": "https://assets.codmunity.gg/optimized/CODA-9-Green.webp",
+    "local_image": "/weapons/bo7_coda-9.webp"
+  },
+  {
+    "name": "Dravec 45",
+    "slug": "dravec-45",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/dravec-45",
+    "image_url": "https://assets.codmunity.gg/optimized/Dravec-45-Green.webp",
+    "local_image": "/weapons/bo7_dravec-45.webp"
+  },
+  {
+    "name": "DS20 Mirage",
+    "slug": "ds20-mirage",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/ds20-mirage",
+    "image_url": "https://assets.codmunity.gg/optimized/DS20-Mirage-Green.webp",
+    "local_image": "/weapons/bo7_ds20-mirage.webp"
+  },
+  {
+    "name": "Echo 12",
+    "slug": "echo-12",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/echo-12",
+    "image_url": "https://assets.codmunity.gg/optimized/Echo-12-Green.webp",
+    "local_image": "/weapons/bo7_echo-12.webp"
+  },
+  {
+    "name": "EGRT-17",
+    "slug": "egrt-17",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/egrt-17",
+    "image_url": "https://assets.codmunity.gg/optimized/EGRT-17.webp",
+    "local_image": "/weapons/bo7_egrt-17.webp"
+  },
+  {
+    "name": "Executioner’s Duet",
+    "slug": "executioners-duet",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/executioners-duet",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_executioners-duet.webp"
+  },
+  {
+    "name": "FG42",
+    "slug": "fg42",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/fg42",
+    "image_url": "https://assets.codmunity.gg/optimized/FG42-Long-Range-Warzone-Loadout-CODMunity-7058.webp",
+    "local_image": "/weapons/bo7_fg42.webp"
+  },
+  {
+    "name": "Flatline MK.II",
+    "slug": "flatline-mkii",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/flatline-mkii",
+    "image_url": "https://assets.codmunity.gg/optimized/Flatline-MK.II-Green.webp",
+    "local_image": "/weapons/bo7_flatline-mkii.webp"
+  },
+  {
+    "name": "GDL Havoc",
+    "slug": "gdl-havoc",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/gdl-havoc",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_gdl-havoc.webp"
+  },
+  {
+    "name": "Gremlin",
+    "slug": "gremlin",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/gremlin",
+    "image_url": "https://assets.codmunity.gg/optimized/Gremlin-Zombies-Black-Ops-7-Loadout-CODMunity-9378.webp",
+    "local_image": "/weapons/bo7_gremlin.webp"
+  },
+  {
+    "name": "Grimhawk",
+    "slug": "grimhawk",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/grimhawk",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_grimhawk.webp"
+  },
+  {
+    "name": "H311-SAW",
+    "slug": "h311-saw",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/h311-saw",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_h311-saw.webp"
+  },
+  {
+    "name": "Hawker HX",
+    "slug": "hawker-hx",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/hawker-hx",
+    "image_url": "https://assets.codmunity.gg/optimized/Hawker-HX-Sniper-Black-Ops-7-Loadout-CODMunity-6258.webp",
+    "local_image": "/weapons/bo7_hawker-hx.webp"
+  },
+  {
+    "name": "Jäger 45",
+    "slug": "jager-45",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/jager-45",
+    "image_url": "https://assets.codmunity.gg/optimized/J%C3%83%C2%A4ger-45-Green.webp",
+    "local_image": "/weapons/bo7_jager-45.webp"
+  },
+  {
+    "name": "Katana",
+    "slug": "katana",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/katana",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_katana.webp"
+  },
+  {
+    "name": "Knife",
+    "slug": "knife",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/knife",
+    "image_url": "https://assets.codmunity.gg/optimized/Knife-Green.webp",
+    "local_image": "/weapons/bo7_knife.webp"
+  },
+  {
+    "name": "Kogot-7",
+    "slug": "kogot-7",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/kogot-7",
+    "image_url": "https://assets.codmunity.gg/optimized/Kogot-7-Zombies-Black-Ops-7-Loadout-CODMunity-1736.webp",
+    "local_image": "/weapons/bo7_kogot-7.webp"
+  },
+  {
+    "name": "KRS-7.62",
+    "slug": "krs-762",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/krs-762",
+    "image_url": "https://assets.codmunity.gg/optimized/KRS-7.62.webp",
+    "local_image": "/weapons/bo7_krs-762.webp"
+  },
+  {
+    "name": "M10 Breacher",
+    "slug": "m10-breacher",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/m10-breacher",
+    "image_url": "https://assets.codmunity.gg/optimized/M10-Breacher-Green.webp",
+    "local_image": "/weapons/bo7_m10-breacher.webp"
+  },
+  {
+    "name": "M15 Mod 0",
+    "slug": "m15-mod-0",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/m15-mod-0",
+    "image_url": "https://assets.codmunity.gg/optimized/M15-Mod-0-Green.webp",
+    "local_image": "/weapons/bo7_m15-mod-0.webp"
+  },
+  {
+    "name": "M34 Novaline",
+    "slug": "m34-novaline",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/m34-novaline",
+    "image_url": "https://assets.codmunity.gg/optimized/M34-Novaline-Green.webp",
+    "local_image": "/weapons/bo7_m34-novaline.webp"
+  },
+  {
+    "name": "M8A1",
+    "slug": "m8a1",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/m8a1",
+    "image_url": "https://assets.codmunity.gg/optimized/M8A1-Green.webp",
+    "local_image": "/weapons/bo7_m8a1.webp"
+  },
+  {
+    "name": "Mace",
+    "slug": "mace",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/mace",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_mace.webp"
+  },
+  {
+    "name": "Maddox RFB",
+    "slug": "maddox-rfb",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/maddox-rfb",
+    "image_url": "https://assets.codmunity.gg/optimized/Maddox-RFB.webp",
+    "local_image": "/weapons/bo7_maddox-rfb.webp"
+  },
+  {
+    "name": "Mammoth",
+    "slug": "mammoth",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/mammoth",
+    "image_url": "https://assets.codmunity.gg/optimized/Mammoth-Zombies-Black-Ops-7-Loadout-CODMunity-5167.webp",
+    "local_image": "/weapons/bo7_mammoth.webp"
+  },
+  {
+    "name": "MK35 ISR",
+    "slug": "mk35-isr",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/mk35-isr",
+    "image_url": "https://assets.codmunity.gg/optimized/MK35-ISR-Long-Range-Warzone-Loadout-CODMunity-2876.webp",
+    "local_image": "/weapons/bo7_mk35-isr.webp"
+  },
+  {
+    "name": "MK.78",
+    "slug": "mk78",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/mk78",
+    "image_url": "https://assets.codmunity.gg/optimized/MK.78-Green.webp",
+    "local_image": "/weapons/bo7_mk78.webp"
+  },
+  {
+    "name": "MPC-25",
+    "slug": "mpc-25",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/mpc-25",
+    "image_url": "https://assets.codmunity.gg/optimized/MPC-25-Close-Range-Warzone-Loadout-CODMunity-8577.webp",
+    "local_image": "/weapons/bo7_mpc-25.webp"
+  },
+  {
+    "name": "MXR-17",
+    "slug": "mxr-17",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/mxr-17",
+    "image_url": "https://assets.codmunity.gg/optimized/MXR-17-Green.webp",
+    "local_image": "/weapons/bo7_mxr-17.webp"
+  },
+  {
+    "name": "NX Ravager",
+    "slug": "nx-ravager",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/nx-ravager",
+    "image_url": "https://assets.codmunity.gg/optimized/NX-Ravager.webp",
+    "local_image": "/weapons/bo7_nx-ravager.webp"
+  },
+  {
+    "name": "Peacekeeper Mk1",
+    "slug": "peacekeeper-mk1",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/peacekeeper-mk1",
+    "image_url": "https://assets.codmunity.gg/optimized/Peacekeeper-Mk1-Green.webp",
+    "local_image": "/weapons/bo7_peacekeeper-mk1.webp"
+  },
+  {
+    "name": "Razor 9mm",
+    "slug": "razor-9mm",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/razor-9mm",
+    "image_url": "https://assets.codmunity.gg/optimized/Razor-9mm-Green.webp",
+    "local_image": "/weapons/bo7_razor-9mm.webp"
+  },
+  {
+    "name": "REV-46",
+    "slug": "rev-46",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/rev-46",
+    "image_url": "https://assets.codmunity.gg/optimized/REV-46-Close-Range-Warzone-Loadout-CODMunity-8892.webp",
+    "local_image": "/weapons/bo7_rev-46.webp"
+  },
+  {
+    "name": "RK-9",
+    "slug": "rk-9",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/rk-9",
+    "image_url": "https://assets.codmunity.gg/optimized/RK-9-Green.webp",
+    "local_image": "/weapons/bo7_rk-9.webp"
+  },
+  {
+    "name": "Roc 20mm",
+    "slug": "roc-20mm",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/roc-20mm",
+    "image_url": "https://assets.codmunity.gg/optimized/english.webp",
+    "local_image": "/weapons/bo7_roc-20mm.webp"
+  },
+  {
+    "name": "Ryden 45K",
+    "slug": "ryden-45k",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/ryden-45k",
+    "image_url": "https://assets.codmunity.gg/optimized/Ryden-45K-Green.webp",
+    "local_image": "/weapons/bo7_ryden-45k.webp"
+  },
+  {
+    "name": "SG-12",
+    "slug": "sg-12",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/sg-12",
+    "image_url": "https://assets.codmunity.gg/optimized/SG-12-Close-Range-Warzone-Loadout-CODMunity-6394.webp",
+    "local_image": "/weapons/bo7_sg-12.webp"
+  },
+  {
+    "name": "Shadow SK",
+    "slug": "shadow-sk",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/shadow-sk",
+    "image_url": "https://assets.codmunity.gg/optimized/Shadow-SK-Sniper-Black-Ops-7-Loadout-CODMunity-7571.webp",
+    "local_image": "/weapons/bo7_shadow-sk.webp"
+  },
+  {
+    "name": "Siren",
+    "slug": "siren",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/siren",
+    "image_url": "https://assets.codmunity.gg/optimized/Siren-Versatile-Black-Ops-7-Loadout-CODMunity-4717.webp",
+    "local_image": "/weapons/bo7_siren.webp"
+  },
+  {
+    "name": "Sokol 545",
+    "slug": "sokol-545",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/sokol-545",
+    "image_url": "https://assets.codmunity.gg/optimized/Sokol-545.webp",
+    "local_image": "/weapons/bo7_sokol-545.webp"
+  },
+  {
+    "name": "Strider 300",
+    "slug": "strider-300",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/strider-300",
+    "image_url": "https://assets.codmunity.gg/optimized/Strider-300-Zombies-Black-Ops-7-Loadout-CODMunity-8882.webp",
+    "local_image": "/weapons/bo7_strider-300.webp"
+  },
+  {
+    "name": "Sturmwolf 45",
+    "slug": "sturmwolf-45",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/sturmwolf-45",
+    "image_url": "https://assets.codmunity.gg/optimized/Sturmwolf-45.webp",
+    "local_image": "/weapons/bo7_sturmwolf-45.webp"
+  },
+  {
+    "name": "Swordfish A1",
+    "slug": "swordfish-a1",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/swordfish-a1",
+    "image_url": "https://assets.codmunity.gg/optimized/Swordfish-A1-Zombies-Black-Ops-7-Loadout-CODMunity-4650.webp",
+    "local_image": "/weapons/bo7_swordfish-a1.webp"
+  },
+  {
+    "name": "TR51 Para",
+    "slug": "tr51-para",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/tr51-para",
+    "image_url": "https://assets.codmunity.gg/optimized/TR51-Para.webp",
+    "local_image": "/weapons/bo7_tr51-para.webp"
+  },
+  {
+    "name": "Velox 5.7",
+    "slug": "velox-57",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/velox-57",
+    "image_url": "https://assets.codmunity.gg/optimized/Velox-5.7-Green.webp",
+    "local_image": "/weapons/bo7_velox-57.webp"
+  },
+  {
+    "name": "VMP",
+    "slug": "vmp",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/vmp",
+    "image_url": "https://assets.codmunity.gg/optimized/VMP-Close-Range-Warzone-Loadout-CODMunity-3357.webp",
+    "local_image": "/weapons/bo7_vmp.webp"
+  },
+  {
+    "name": "Voyak KT-3",
+    "slug": "voyak-kt-3",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/voyak-kt-3",
+    "image_url": "https://assets.codmunity.gg/optimized/Voyak-KT-3-Long-Range-Warzone-Loadout-CODMunity-8180.webp",
+    "local_image": "/weapons/bo7_voyak-kt-3.webp"
+  },
+  {
+    "name": "VS Recon",
+    "slug": "vs-recon",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/vs-recon",
+    "image_url": "https://assets.codmunity.gg/optimized/VS-Recon-Sniper-Black-Ops-7-Loadout-CODMunity-9220.webp",
+    "local_image": "/weapons/bo7_vs-recon.webp"
+  },
+  {
+    "name": "VST",
+    "slug": "vst",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/vst",
+    "image_url": "https://assets.codmunity.gg/optimized/VST.webp",
+    "local_image": "/weapons/bo7_vst.webp"
+  },
+  {
+    "name": "VX Compact",
+    "slug": "vx-compact",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/vx-compact",
+    "image_url": "https://assets.codmunity.gg/optimized/VX-Compact-Long-Range-Warzone-Loadout-CODMunity-9375.webp",
+    "local_image": "/weapons/bo7_vx-compact.webp"
+  },
+  {
+    "name": "Warden 308",
+    "slug": "warden-308",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/warden-308",
+    "image_url": "https://assets.codmunity.gg/optimized/Warden-308-Green.webp",
+    "local_image": "/weapons/bo7_warden-308.webp"
+  },
+  {
+    "name": "X9 Maverick",
+    "slug": "x9-maverick",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/x9-maverick",
+    "image_url": "https://assets.codmunity.gg/optimized/X9-Maverick-Green.webp",
+    "local_image": "/weapons/bo7_x9-maverick.webp"
+  },
+  {
+    "name": "XM325",
+    "slug": "xm325",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/xm325",
+    "image_url": "https://assets.codmunity.gg/optimized/XM325-Green.webp",
+    "local_image": "/weapons/bo7_xm325.webp"
+  },
+  {
+    "name": "XR-3 Ion",
+    "slug": "xr-3-ion",
+    "game": "bo7",
+    "source_url": "https://codmunity.gg/weapon/bo7/xr-3-ion",
+    "image_url": "https://assets.codmunity.gg/optimized/XR-3-Ion-Green.webp",
+    "local_image": "/weapons/bo7_xr-3-ion.webp"
+  },
+  {
+    "name": "9MM PM",
+    "slug": "9mm-pm",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/9mm-pm",
+    "image_url": "https://assets.codmunity.gg/optimized/9MM-PM-Secondary-Warzone-Loadout-CODMunity-5022.webp",
+    "local_image": "/weapons/bo6_9mm-pm.webp"
+  },
+  {
+    "name": "ABR A1",
+    "slug": "abr-a1",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/abr-a1",
+    "image_url": "https://assets.codmunity.gg/optimized/ABR-A1-Long-Range-Warzone-Loadout-CODMunity-2815.webp",
+    "local_image": "/weapons/bo6_abr-a1.webp"
+  },
+  {
+    "name": "AEK-973",
+    "slug": "aek-973",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/aek-973",
+    "image_url": "https://assets.codmunity.gg/optimized/AEK-973-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_aek-973.webp"
+  },
+  {
+    "name": "AK-74",
+    "slug": "ak-74",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/ak-74",
+    "image_url": "https://assets.codmunity.gg/optimized/ak-74-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_ak-74.webp"
+  },
+  {
+    "name": "AMES 85",
+    "slug": "ames-85",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/ames-85",
+    "image_url": "https://assets.codmunity.gg/optimized/AMES-85-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_ames-85.webp"
+  },
+  {
+    "name": "AMR Mod 4",
+    "slug": "amr-mod-4",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/amr-mod-4",
+    "image_url": "https://assets.codmunity.gg/optimized/AMR-MOD-4.webp",
+    "local_image": "/weapons/bo6_amr-mod-4.webp"
+  },
+  {
+    "name": "AS VAL",
+    "slug": "as-val",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/as-val",
+    "image_url": "https://assets.codmunity.gg/optimized/AS-VAL-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_as-val.webp"
+  },
+  {
+    "name": "ASG-89",
+    "slug": "asg-89",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/asg-89",
+    "image_url": "https://assets.codmunity.gg/optimized/ASG-89-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_asg-89.webp"
+  },
+  {
+    "name": "Baseball Bat",
+    "slug": "baseball-bat",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/baseball-bat",
+    "image_url": "https://assets.codmunity.gg/optimized/Baseball-Bat-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_baseball-bat.webp"
+  },
+  {
+    "name": "Bo Staff",
+    "slug": "bo-staff",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/bo-staff",
+    "image_url": "https://assets.codmunity.gg/optimized/Bo-Staff.webp",
+    "local_image": "/weapons/bo6_bo-staff.webp"
+  },
+  {
+    "name": "Boxing Gloves",
+    "slug": "boxing-gloves",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/boxing-gloves",
+    "image_url": "https://assets.codmunity.gg/optimized/Boxing-Gloves.webp",
+    "local_image": "/weapons/bo6_boxing-gloves.webp"
+  },
+  {
+    "name": "C9",
+    "slug": "c9",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/c9",
+    "image_url": "https://assets.codmunity.gg/optimized/C9-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_c9.webp"
+  },
+  {
+    "name": "Chainsaw",
+    "slug": "chainsaw",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/chainsaw",
+    "image_url": "https://assets.codmunity.gg/optimized/Chainsaw_wpn_bo6.webp",
+    "local_image": "/weapons/bo6_chainsaw.webp"
+  },
+  {
+    "name": "CIGMA 2B",
+    "slug": "cigma-2b",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/cigma-2b",
+    "image_url": "https://assets.codmunity.gg/optimized/CIGMA-2B-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_cigma-2b.webp"
+  },
+  {
+    "name": "Cleaver",
+    "slug": "cleaver",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/cleaver",
+    "image_url": "https://assets.codmunity.gg/optimized/Cleaver.webp",
+    "local_image": "/weapons/bo6_cleaver.webp"
+  },
+  {
+    "name": "CR-56 Amax",
+    "slug": "cr-56-amax",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/cr-56-amax",
+    "image_url": "https://assets.codmunity.gg/optimized/CR-56-Amax.webp",
+    "local_image": "/weapons/bo6_cr-56-amax.webp"
+  },
+  {
+    "name": "Cypher 091",
+    "slug": "cypher-091",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/cypher-091",
+    "image_url": "https://assets.codmunity.gg/optimized/Cypher-091.webp",
+    "local_image": "/weapons/bo6_cypher-091.webp"
+  },
+  {
+    "name": "D1.3 Sector",
+    "slug": "d13-sector",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/d13-sector",
+    "image_url": "https://assets.codmunity.gg/optimized/D1.3-Sector.webp",
+    "local_image": "/weapons/bo6_d13-sector.webp"
+  },
+  {
+    "name": "DM-10",
+    "slug": "dm-10",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/dm-10",
+    "image_url": "https://assets.codmunity.gg/optimized/DM-10-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_dm-10.webp"
+  },
+  {
+    "name": "Dresden 9mm",
+    "slug": "dresden-9mm",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/dresden-9mm",
+    "image_url": "https://assets.codmunity.gg/optimized/Dresden-9mm.webp",
+    "local_image": "/weapons/bo6_dresden-9mm.webp"
+  },
+  {
+    "name": "Essex Model 07",
+    "slug": "essex-model-07",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/essex-model-07",
+    "image_url": "https://assets.codmunity.gg/optimized/Essex-Model-07-Sniper-Warzone-Loadout-CODMunity-8506.webp",
+    "local_image": "/weapons/bo6_essex-model-07.webp"
+  },
+  {
+    "name": "Feng 82",
+    "slug": "feng-82",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/feng-82",
+    "image_url": "https://assets.codmunity.gg/optimized/Feng-82.webp",
+    "local_image": "/weapons/bo6_feng-82.webp"
+  },
+  {
+    "name": "FFAR 1",
+    "slug": "ffar-1",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/ffar-1",
+    "image_url": "https://assets.codmunity.gg/optimized/FFAR-1-Close-Range-Warzone-Loadout-CODMunity-7360.webp",
+    "local_image": "/weapons/bo6_ffar-1.webp"
+  },
+  {
+    "name": "GOBLIN MK 2",
+    "slug": "goblin-mk-2",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/goblin-mk-2",
+    "image_url": "https://assets.codmunity.gg/optimized/GOBLIN-MK-2-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_goblin-mk-2.webp"
+  },
+  {
+    "name": "GPMG-7",
+    "slug": "gpmg-7",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/gpmg-7",
+    "image_url": "https://assets.codmunity.gg/optimized/GPMG-7-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_gpmg-7.webp"
+  },
+  {
+    "name": "GPR 91",
+    "slug": "gpr-91",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/gpr-91",
+    "image_url": "https://assets.codmunity.gg/optimized/GPR-91-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_gpr-91.webp"
+  },
+  {
+    "name": "Gravemark .357 Revolver",
+    "slug": "gravemark-357-revolver",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/gravemark-357-revolver",
+    "image_url": "https://assets.codmunity.gg/optimized/357-Gravemark.webp",
+    "local_image": "/weapons/bo6_gravemark-357-revolver.webp"
+  },
+  {
+    "name": "Grekhova",
+    "slug": "grekhova",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/grekhova",
+    "image_url": "https://assets.codmunity.gg/optimized/Grekhova-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_grekhova.webp"
+  },
+  {
+    "name": "GS45",
+    "slug": "gs45",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/gs45",
+    "image_url": "https://assets.codmunity.gg/optimized/Gs45-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_gs45.webp"
+  },
+  {
+    "name": "HDR",
+    "slug": "hdr",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/hdr",
+    "image_url": "https://assets.codmunity.gg/optimized/HDR.webp",
+    "local_image": "/weapons/bo6_hdr.webp"
+  },
+  {
+    "name": "HE-1",
+    "slug": "he-1",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/he-1",
+    "image_url": "https://assets.codmunity.gg/optimized/HE-1-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_he-1.webp"
+  },
+  {
+    "name": "JACKAL PDW",
+    "slug": "jackal-pdw",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/jackal-pdw",
+    "image_url": "https://assets.codmunity.gg/optimized/JACKAL-PDW-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_jackal-pdw.webp"
+  },
+  {
+    "name": "Kali Sticks",
+    "slug": "kali-sticks",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/kali-sticks",
+    "image_url": "https://assets.codmunity.gg/optimized/Kali-Sticks.webp",
+    "local_image": "/weapons/bo6_kali-sticks.webp"
+  },
+  {
+    "name": "Katanas",
+    "slug": "katanas",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/katanas",
+    "image_url": "https://assets.codmunity.gg/optimized/Katanas.webp",
+    "local_image": "/weapons/bo6_katanas.webp"
+  },
+  {
+    "name": "KILO 141",
+    "slug": "kilo-141",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/kilo-141",
+    "image_url": "https://assets.codmunity.gg/optimized/Kilo-141.webp",
+    "local_image": "/weapons/bo6_kilo-141.webp"
+  },
+  {
+    "name": "Knife",
+    "slug": "knife",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/knife",
+    "image_url": "https://assets.codmunity.gg/optimized/Knife-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_knife.webp"
+  },
+  {
+    "name": "KOMPAKT 92",
+    "slug": "kompakt-92",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/kompakt-92",
+    "image_url": "https://assets.codmunity.gg/optimized/KOMPAKT-92-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_kompakt-92.webp"
+  },
+  {
+    "name": "KRIG C",
+    "slug": "krig-c",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/krig-c",
+    "image_url": "https://assets.codmunity.gg/optimized/KRIG-C.webp",
+    "local_image": "/weapons/bo6_krig-c.webp"
+  },
+  {
+    "name": "KSV",
+    "slug": "ksv",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/ksv",
+    "image_url": "https://assets.codmunity.gg/optimized/KSV-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_ksv.webp"
+  },
+  {
+    "name": "Ladra",
+    "slug": "ladra",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/ladra",
+    "image_url": "https://assets.codmunity.gg/optimized/Ladra.webp",
+    "local_image": "/weapons/bo6_ladra.webp"
+  },
+  {
+    "name": "LC10",
+    "slug": "lc10",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/lc10",
+    "image_url": "https://assets.codmunity.gg/optimized/LC10.webp",
+    "local_image": "/weapons/bo6_lc10.webp"
+  },
+  {
+    "name": "LR 7.62",
+    "slug": "lr-762",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/lr-762",
+    "image_url": "https://assets.codmunity.gg/optimized/LR.7-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_lr-762.webp"
+  },
+  {
+    "name": "LW3A1 Frostline",
+    "slug": "lw3a1-frostline",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/lw3a1-frostline",
+    "image_url": "https://assets.codmunity.gg/optimized/LW3A1-Frostline-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_lw3a1-frostline.webp"
+  },
+  {
+    "name": "Maelstrom",
+    "slug": "maelstrom",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/maelstrom",
+    "image_url": "https://assets.codmunity.gg/optimized/Maelstrom.webp",
+    "local_image": "/weapons/bo6_maelstrom.webp"
+  },
+  {
+    "name": "MARINE SP",
+    "slug": "marine-sp",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/marine-sp",
+    "image_url": "https://assets.codmunity.gg/optimized/Marine-SP-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_marine-sp.webp"
+  },
+  {
+    "name": "Merrick 556",
+    "slug": "merrick-556",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/merrick-556",
+    "image_url": "https://assets.codmunity.gg/optimized/Merrick-556-Sniper-Support-Warzone-Loadout-CODMunity-2044.webp",
+    "local_image": "/weapons/bo6_merrick-556.webp"
+  },
+  {
+    "name": "MODEL L",
+    "slug": "model-l",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/model-l",
+    "image_url": "https://assets.codmunity.gg/optimized/MODEL-L-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_model-l.webp"
+  },
+  {
+    "name": "Nail Gun",
+    "slug": "nail-gun",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/nail-gun",
+    "image_url": "https://assets.codmunity.gg/optimized/Nail-Gun.webp",
+    "local_image": "/weapons/bo6_nail-gun.webp"
+  },
+  {
+    "name": "Nunchaku",
+    "slug": "nunchaku",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/nunchaku",
+    "image_url": "https://assets.codmunity.gg/optimized/Nunchaku.webp",
+    "local_image": "/weapons/bo6_nunchaku.webp"
+  },
+  {
+    "name": "Olympia",
+    "slug": "olympia",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/olympia",
+    "image_url": "https://assets.codmunity.gg/optimized/Olympia1.webp",
+    "local_image": "/weapons/bo6_olympia.webp"
+  },
+  {
+    "name": "Pickaxe",
+    "slug": "pickaxe",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/pickaxe",
+    "image_url": "https://assets.codmunity.gg/optimized/Pickaxe1.webp",
+    "local_image": "/weapons/bo6_pickaxe.webp"
+  },
+  {
+    "name": "PML 5.56",
+    "slug": "pml-556",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/pml-556",
+    "image_url": "https://assets.codmunity.gg/optimized/PML.webp",
+    "local_image": "/weapons/bo6_pml-556.webp"
+  },
+  {
+    "name": "Power Drill",
+    "slug": "power-drill",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/power-drill",
+    "image_url": "https://assets.codmunity.gg/optimized/Power-Drill.webp",
+    "local_image": "/weapons/bo6_power-drill.webp"
+  },
+  {
+    "name": "PP-919",
+    "slug": "pp-919",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/pp-919",
+    "image_url": "https://assets.codmunity.gg/optimized/PP-919-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_pp-919.webp"
+  },
+  {
+    "name": "PPSh-41",
+    "slug": "ppsh-41",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/ppsh-41",
+    "image_url": "https://assets.codmunity.gg/optimized/PPSh-41.webp",
+    "local_image": "/weapons/bo6_ppsh-41.webp"
+  },
+  {
+    "name": "PU-21",
+    "slug": "pu-21",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/pu-21",
+    "image_url": "https://assets.codmunity.gg/optimized/PU-21-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_pu-21.webp"
+  },
+  {
+    "name": "Sai",
+    "slug": "sai",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/sai",
+    "image_url": "https://assets.codmunity.gg/optimized/Sai.webp",
+    "local_image": "/weapons/bo6_sai.webp"
+  },
+  {
+    "name": "SAUG",
+    "slug": "saug",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/saug",
+    "image_url": "https://assets.codmunity.gg/optimized/SAUG.webp",
+    "local_image": "/weapons/bo6_saug.webp"
+  },
+  {
+    "name": "Sirin 9mm",
+    "slug": "sirin-9mm",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/sirin-9mm",
+    "image_url": "https://assets.codmunity.gg/optimized/Sirin-9mm.webp",
+    "local_image": "/weapons/bo6_sirin-9mm.webp"
+  },
+  {
+    "name": "Skateboard",
+    "slug": "skateboard",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/skateboard",
+    "image_url": "https://assets.codmunity.gg/optimized/Skateboard.webp",
+    "local_image": "/weapons/bo6_skateboard.webp"
+  },
+  {
+    "name": "Stryder .22",
+    "slug": "stryder-22",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/stryder-22",
+    "image_url": "https://assets.codmunity.gg/optimized/Stryder-.22-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_stryder-22.webp"
+  },
+  {
+    "name": "SVD",
+    "slug": "svd",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/svd",
+    "image_url": "https://assets.codmunity.gg/optimized/SVD-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_svd.webp"
+  },
+  {
+    "name": "SWAT 5.56",
+    "slug": "swat-556",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/swat-556",
+    "image_url": "https://assets.codmunity.gg/optimized/SWAFT-5.56-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_swat-556.webp"
+  },
+  {
+    "name": "TANTO .22",
+    "slug": "tanto-22",
+    "game": "bo6",
+    "source_url": "https://codmunity.gg/weapon/bo6/tanto-22",
+    "image_url": "https://assets.codmunity.gg/optimized/Tanto-.22-Dark-Spine.webp",
+    "local_image": "/weapons/bo6_tanto-22.webp"
+  }
+]

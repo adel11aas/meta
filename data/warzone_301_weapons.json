@@ -1,0 +1,2711 @@
+[
+  {
+    "name": "ACR",
+    "slug": "acr",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "ACR (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "AK-12",
+    "slug": "ak-12",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AK-12 (Assault Rifles) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "AK-27",
+    "slug": "ak-27",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AK-27 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "AK-47",
+    "slug": "ak-47",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AK-47 (Assault Rifles) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "AK-74",
+    "slug": "ak-74",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AK-74 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "AK-74u (MWIII)",
+    "slug": "ak-74u-mwiii",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AK-74u (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "AMES 85",
+    "slug": "ames-85",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AMES 85 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "AN-94",
+    "slug": "an-94",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AN-94 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "AS VAL",
+    "slug": "as-val",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AS VAL (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "AS-44",
+    "slug": "as-44",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AS-44 (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "AUG (rifle) (BO6)",
+    "slug": "aug-rifle-bo6",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AUG (rifle) (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "AUG A3",
+    "slug": "aug-a3",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AUG A3 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Automaton",
+    "slug": "automaton",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Automaton (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Axion",
+    "slug": "axion",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Axion (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Bal-27",
+    "slug": "bal-27",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Bal-27 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "BAR",
+    "slug": "bar",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "BAR (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "C58",
+    "slug": "c58",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "C58 (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Cooper Carbine",
+    "slug": "cooper-carbine",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Cooper Carbine (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "CR-56 AMAX",
+    "slug": "cr-56-amax",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "CR-56 AMAX (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Cronen Osprey",
+    "slug": "cronen-osprey",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Cronen Osprey (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Cronen Squall (MW4)",
+    "slug": "cronen-squall-mw4",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Cronen Squall (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Cypher 091",
+    "slug": "cypher-091",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Cypher 091 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "DS20 Mirage",
+    "slug": "ds20-mirage",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "DS20 Mirage (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "EGRT-17",
+    "slug": "egrt-17",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "EGRT-17 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "EM1",
+    "slug": "em1",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "EM1 (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "EM2",
+    "slug": "em2",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "EM2 (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "F2000",
+    "slug": "f2000",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "F2000 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "FAL (MW2019)",
+    "slug": "fal-mw2019",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FAL (Assault Rifles) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "FAL OSW",
+    "slug": "fal-osw",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FAL OSW (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "FAMAS",
+    "slug": "famas",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FAMAS (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "FARA 83",
+    "slug": "fara-83",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FARA 83 (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "FFAR",
+    "slug": "ffar",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FFAR (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "FG42",
+    "slug": "fg42",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FG42 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Galil",
+    "slug": "galil",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Galil (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Goblin Mk2",
+    "slug": "goblin-mk2",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Goblin Mk2 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Grau 5.56",
+    "slug": "grau-556",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Grau 5.56 (Assault Rifles) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Groza",
+    "slug": "groza",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Groza (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Han 86",
+    "slug": "han-86",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Han 86 (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Holger 556",
+    "slug": "holger-556",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Holger 556 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Honey Badger (weapon)",
+    "slug": "honey-badger-weapon",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Honey Badger (weapon) (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Hyeon Burst",
+    "slug": "hyeon-burst",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Hyeon Burst (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "ISO Hemlock",
+    "slug": "iso-hemlock",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "ISO Hemlock (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "ITRA Burst",
+    "slug": "itra-burst",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "ITRA Burst (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Kastov 545",
+    "slug": "kastov-545",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Kastov 545 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Kastov 762",
+    "slug": "kastov-762",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Kastov 762 (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "KG M40",
+    "slug": "kg-m40",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "KG M40 (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Kilo 141",
+    "slug": "kilo-141",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Kilo 141 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Krig 6",
+    "slug": "krig-6",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Krig 6 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "L85",
+    "slug": "l85",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "L85 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Lachmann-556",
+    "slug": "lachmann-556",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Lachmann-556 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M13",
+    "slug": "m13",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M13 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M13C",
+    "slug": "m13c",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M13C (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M15 Mod 0",
+    "slug": "m15-mod-0",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M15 Mod 0 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "M16 (MWIII)",
+    "slug": "m16-mwiii",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M16 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M16A1",
+    "slug": "m16a1",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M16A1 (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "M4A1",
+    "slug": "m4a1",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M4A1 (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Maddox RFB",
+    "slug": "maddox-rfb",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Maddox RFB (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Merrick 556",
+    "slug": "merrick-556",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Merrick 556 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "MK35 ISR",
+    "slug": "mk35-isr",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MK35 ISR (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Model L",
+    "slug": "model-l",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Model L (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "MXR-17",
+    "slug": "mxr-17",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MXR-17 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Nikita AVT",
+    "slug": "nikita-avt",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Nikita AVT (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "NZ-41",
+    "slug": "nz-41",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "NZ-41 (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Oden",
+    "slug": "oden",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Oden (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Patriot XMR",
+    "slug": "patriot-xmr",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Patriot XMR (Assault Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Peacekeeper Mk1",
+    "slug": "peacekeeper-mk1",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Peacekeeper Mk1 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "SA-805",
+    "slug": "sa-805",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SA-805 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "SCAR-H (MW2019)",
+    "slug": "scar-h-mw2019",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SCAR-H (Assault Rifles) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "SCAR-L",
+    "slug": "scar-l",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SCAR-L (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "STG-44",
+    "slug": "stg-44",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "STG-44 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "TAR-21",
+    "slug": "tar-21",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "TAR-21 (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Tempus Razorback",
+    "slug": "tempus-razorback",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Tempus Razorback (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "TR-76 Geist",
+    "slug": "tr-76-geist",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "TR-76 Geist (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Type 95",
+    "slug": "type-95",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Type 95 (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Type 97 (assault rifle)",
+    "slug": "type-97-assault-rifle",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Type 97 (assault rifle) (Assault Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Vargo 52",
+    "slug": "vargo-52",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Vargo 52 (Assault Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Volkssturmgewehr",
+    "slug": "volkssturmgewehr",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Volkssturmgewehr (Assault Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Voyak KT-3",
+    "slug": "voyak-kt-3",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Voyak KT-3 (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "VX Compact",
+    "slug": "vx-compact",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "VX Compact (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "X9 Maverick",
+    "slug": "x9-maverick",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "X9 Maverick (Assault Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "XM4",
+    "slug": "xm4",
+    "category": "Assault Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "XM4 (Assault Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "BAS-B",
+    "slug": "bas-b",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "BAS-B (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Cronen Squall (MWIII)",
+    "slug": "cronen-squall-mwiii",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Cronen Squall (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "DTIR 30-06",
+    "slug": "dtir-30-06",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "DTIR 30-06 (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "FTac Recon",
+    "slug": "ftac-recon",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FTac Recon (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "G3",
+    "slug": "g3",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "G3 (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M14 (MWIII)",
+    "slug": "m14-mwiii",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M14 (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "MTZ-762",
+    "slug": "mtz-762",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MTZ-762 (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "SCAR-H (MWIII)",
+    "slug": "scar-h-mwiii",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SCAR-H (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Sidewinder (weapon)",
+    "slug": "sidewinder-weapon",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Sidewinder (weapon) (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "SOA Subverter",
+    "slug": "soa-subverter",
+    "category": "Battle Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SOA Subverter (Battle Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "556 Icarus",
+    "slug": "556-icarus",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "556 Icarus (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Ameli",
+    "slug": "ameli",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Ameli (LMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "APOC-338",
+    "slug": "apoc-338",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "APOC-338 (LMGs) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "AUG HBAR",
+    "slug": "aug-hbar",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "AUG HBAR (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Bren",
+    "slug": "bren",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Bren (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "DP-28",
+    "slug": "dp-28",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "DP-28 (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Feng 82",
+    "slug": "feng-82",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Feng 82 (LMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "FiNN LMG",
+    "slug": "finn-lmg",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "FiNN LMG (LMGs) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "GPMG-7",
+    "slug": "gpmg-7",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "GPMG-7 (LMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "HAMR",
+    "slug": "hamr",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "HAMR (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "HK21",
+    "slug": "hk21",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "HK21 (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "HK421",
+    "slug": "hk421",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "HK421 (LMGs) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Kastov LSW",
+    "slug": "kastov-lsw",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Kastov LSW (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "L86 LSW",
+    "slug": "l86-lsw",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "L86 LSW (LMGs) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Lienna 57",
+    "slug": "lienna-57",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Lienna 57 (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "M249 SAW",
+    "slug": "m249-saw",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "M249 SAW (LMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "M60",
+    "slug": "m60",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "M60 (LMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "M91",
+    "slug": "m91",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "M91 (LMGs) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Mammoth (weapon)",
+    "slug": "mammoth-weapon",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Mammoth (weapon) (LMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "MG34",
+    "slug": "mg34",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "MG34 (LMGs) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "MG36",
+    "slug": "mg36",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "MG36 (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "MG42",
+    "slug": "mg42",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "MG42 (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "MK.78",
+    "slug": "mk78",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "MK.78 (LMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "PKM",
+    "slug": "pkm",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "PKM (LMGs) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "PKP Pecheneg",
+    "slug": "pkp-pecheneg",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "PKP Pecheneg (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "PU-21",
+    "slug": "pu-21",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "PU-21 (LMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "QBB LSW",
+    "slug": "qbb-lsw",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "QBB LSW (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "RAAL MG",
+    "slug": "raal-mg",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "RAAL MG (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "RPD",
+    "slug": "rpd",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "RPD (LMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "RPK",
+    "slug": "rpk",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "RPK (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "SAKIN MG38",
+    "slug": "sakin-mg38",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "SAKIN MG38 (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Sokol 545",
+    "slug": "sokol-545",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Sokol 545 (LMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Stoner 63",
+    "slug": "stoner-63",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Stoner 63 (LMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "TAQ Evolvere",
+    "slug": "taq-evolvere",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "TAQ Evolvere (LMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Type 11",
+    "slug": "type-11",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Type 11 (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Type 73",
+    "slug": "type-73",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Type 73 (LMGs) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "UGM-8",
+    "slug": "ugm-8",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "UGM-8 (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Whitley",
+    "slug": "whitley",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Whitley (LMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "XM325",
+    "slug": "xm325",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "XM325 (LMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "XMG (Black Ops 6)",
+    "slug": "xmg-black-ops-6",
+    "category": "LMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "XMG (Black Ops 6) (LMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "A.R.C. M1",
+    "slug": "arc-m1",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "A.R.C. M1 (Launchers) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "AAROW 109",
+    "slug": "aarow-109",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "AAROW 109 (Launchers) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Bow",
+    "slug": "bow",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Bow (Launchers) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Cigma 2",
+    "slug": "cigma-2",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Cigma 2 (Launchers) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "FGM-148 Javelin",
+    "slug": "fgm-148-javelin",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "FGM-148 Javelin (Launchers) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "FIM-92 Stinger",
+    "slug": "fim-92-stinger",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "FIM-92 Stinger (Launchers) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "M1 Bazooka",
+    "slug": "m1-bazooka",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "M1 Bazooka (Launchers) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "MK11 Launcher",
+    "slug": "mk11-launcher",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "MK11 Launcher (Launchers) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Panzerfaust (modern)",
+    "slug": "panzerfaust-modern",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Panzerfaust (modern) (Launchers) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Panzerfaust 60",
+    "slug": "panzerfaust-60",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Panzerfaust 60 (Launchers) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Panzerschreck",
+    "slug": "panzerschreck",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Panzerschreck (Launchers) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "PILA",
+    "slug": "pila",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "PILA (Launchers) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "PM-40 Anvil",
+    "slug": "pm-40-anvil",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "PM-40 Anvil (Launchers) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "RPG",
+    "slug": "rpg",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "RPG (Launchers) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "RPG-7",
+    "slug": "rpg-7",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "RPG-7 (Launchers) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Stormender",
+    "slug": "stormender",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Stormender (Launchers) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Strela-P",
+    "slug": "strela-p",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "Strela-P (Launchers) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "War Machine",
+    "slug": "war-machine",
+    "category": "Launchers",
+    "game": "Call of Duty: Warzone",
+    "description": "War Machine (Launchers) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "ACR 6.8",
+    "slug": "acr-68",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "ACR 6.8 (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "AEK-973",
+    "slug": "aek-973",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AEK-973 (Marksman Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "AUG (rifle) (CW)",
+    "slug": "aug-rifle-cw",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "AUG (rifle) (Marksman Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "CARV.2",
+    "slug": "carv2",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "CARV.2 (Marksman Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Crossbow",
+    "slug": "crossbow",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Crossbow (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "DM56",
+    "slug": "dm56",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "DM56 (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Essex Model 07",
+    "slug": "essex-model-07",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Essex Model 07 (Marksman Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "FAL (BO6)",
+    "slug": "fal-bo6",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "FAL (Marksman Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Gewehr 43",
+    "slug": "gewehr-43",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Gewehr 43 (Marksman Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Kar98k",
+    "slug": "kar98k",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Kar98k (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "KRS-7.62",
+    "slug": "krs-762",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "KRS-7.62 (Marksman Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "KVD Enforcer",
+    "slug": "kvd-enforcer",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "KVD Enforcer (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "LM-S",
+    "slug": "lm-s",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "LM-S (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M1 Garand",
+    "slug": "m1-garand",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M1 Garand (Marksman Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "M14 (CW)",
+    "slug": "m14-cw",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M14 (Marksman Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "M14 EBR",
+    "slug": "m14-ebr",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M14 EBR (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "M16 (CW)",
+    "slug": "m16-cw",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M16 (Marksman Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "M1916",
+    "slug": "m1916",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M1916 (Marksman Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "M34 Novaline",
+    "slug": "m34-novaline",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M34 Novaline (Marksman Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "M8A1",
+    "slug": "m8a1",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "M8A1 (Marksman Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "MK2 Carbine",
+    "slug": "mk2-carbine",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MK2 Carbine (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Mosin-Nagant",
+    "slug": "mosin-nagant",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Mosin-Nagant (Marksman Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "MR-28",
+    "slug": "mr-28",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MR-28 (Marksman Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "MR23",
+    "slug": "mr23",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MR23 (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "MTZ Interceptor",
+    "slug": "mtz-interceptor",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "MTZ Interceptor (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Oris 8.6",
+    "slug": "oris-86",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Oris 8.6 (Marksman Rifles) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "SA-B 50",
+    "slug": "sa-b-50",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SA-B 50 (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "SKS",
+    "slug": "sks",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SKS (Marksman Rifles) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "SP-R 208",
+    "slug": "sp-r-208",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SP-R 208 (Marksman Rifles) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "SVT-40",
+    "slug": "svt-40",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SVT-40 (Marksman Rifles) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "SVU",
+    "slug": "svu",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SVU (Marksman Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "SWAT 5.56",
+    "slug": "swat-556",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SWAT 5.56 (Marksman Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "SwordFish",
+    "slug": "swordfish",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "SwordFish (Marksman Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Tempus Torrent",
+    "slug": "tempus-torrent",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Tempus Torrent (Marksman Rifles) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Type 63",
+    "slug": "type-63",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Type 63 (Marksman Rifles) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Warden 308",
+    "slug": "warden-308",
+    "category": "Marksman Rifles",
+    "game": "Call of Duty: Warzone",
+    "description": "Warden 308 (Marksman Rifles) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Arcblade",
+    "slug": "arcblade",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Arcblade (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Axe",
+    "slug": "axe",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Axe (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Ballistic Knife",
+    "slug": "ballistic-knife",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Ballistic Knife (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Baseball Bat",
+    "slug": "baseball-bat",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Baseball Bat (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Bo Staff",
+    "slug": "bo-staff",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Bo Staff (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Box Cutter",
+    "slug": "box-cutter",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Box Cutter (Melee) from MWII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWII"
+  },
+  {
+    "name": "Cane",
+    "slug": "cane",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Cane (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Cavalry Shield",
+    "slug": "cavalry-shield",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Cavalry Shield (Melee) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Chainsaw (melee weapon)",
+    "slug": "chainsaw-melee-weapon",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Chainsaw (melee weapon) (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Cinderblock",
+    "slug": "cinderblock",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Cinderblock (Melee) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Clawhammer",
+    "slug": "clawhammer",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Clawhammer (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Cleaver",
+    "slug": "cleaver",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Cleaver (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Combat Knife",
+    "slug": "combat-knife",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Combat Knife (Melee) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Dual Kamas",
+    "slug": "dual-kamas",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Dual Kamas (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Dual Kodachis",
+    "slug": "dual-kodachis",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Dual Kodachis (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Fists",
+    "slug": "fists",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Fists (Melee) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Flatline Mk.II",
+    "slug": "flatline-mkii",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Flatline Mk.II (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "FS Fighting Knife",
+    "slug": "fs-fighting-knife",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "FS Fighting Knife (Melee) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Gutter Knife",
+    "slug": "gutter-knife",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Gutter Knife (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "H311-SAW",
+    "slug": "h311-saw",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "H311-SAW (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Hammer and Sickle",
+    "slug": "hammer-and-sickle",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Hammer and Sickle (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Hatchetman",
+    "slug": "hatchetman",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Hatchetman (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Ice Axe",
+    "slug": "ice-axe",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Ice Axe (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Kali Sticks",
+    "slug": "kali-sticks",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Kali Sticks (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Karambit Knife",
+    "slug": "karambit-knife",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Karambit Knife (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Katana",
+    "slug": "katana",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Katana (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Knife",
+    "slug": "knife",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Knife (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Mace (weapon)",
+    "slug": "mace-weapon",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Mace (weapon) (Melee) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Machete",
+    "slug": "machete",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Machete (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Nunchucks",
+    "slug": "nunchucks",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Nunchucks (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Pickaxe",
+    "slug": "pickaxe",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Pickaxe (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Power Drill",
+    "slug": "power-drill",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Power Drill (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Prizefighters",
+    "slug": "prizefighters",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Prizefighters (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Push Dagger",
+    "slug": "push-dagger",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Push Dagger (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Riot Shield",
+    "slug": "riot-shield",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Riot Shield (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Sai",
+    "slug": "sai",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Sai (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Sawtooth",
+    "slug": "sawtooth",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Sawtooth (Melee) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Scissors",
+    "slug": "scissors",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Scissors (Melee) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Screwdriver",
+    "slug": "screwdriver",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Screwdriver (Melee) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Scythe (melee weapon)",
+    "slug": "scythe-melee-weapon",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Scythe (melee weapon) (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Shiv",
+    "slug": "shiv",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Shiv (Melee) from MWII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWII"
+  },
+  {
+    "name": "Shovel",
+    "slug": "shovel",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Shovel (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Sickle",
+    "slug": "sickle",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Sickle (Melee) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Skateboard",
+    "slug": "skateboard",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Skateboard (Melee) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Skål Crusher",
+    "slug": "skl-crusher",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Skål Crusher (Melee) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Sledgehammer",
+    "slug": "sledgehammer",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Sledgehammer (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Spear",
+    "slug": "spear",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Spear (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Sword",
+    "slug": "sword",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Sword (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Tonfa",
+    "slug": "tonfa",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Tonfa (Melee) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Two-Headed Axe",
+    "slug": "two-headed-axe",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Two-Headed Axe (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Wakizashi",
+    "slug": "wakizashi",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "Wakizashi (Melee) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "ZLR Talonhawk",
+    "slug": "zlr-talonhawk",
+    "category": "Melee",
+    "game": "Call of Duty: Warzone",
+    "description": "ZLR Talonhawk (Melee) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": ".357 Magnum",
+    "slug": "357-magnum",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": ".357 Magnum (Pistols) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "9mm Daemon",
+    "slug": "9mm-daemon",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "9mm Daemon (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Basilisk",
+    "slug": "basilisk",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Basilisk (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "CODA 9",
+    "slug": "coda-9",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "CODA 9 (Pistols) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Desert Eagle",
+    "slug": "desert-eagle",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Desert Eagle (Pistols) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "G18",
+    "slug": "g18",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "G18 (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Gravemark .357",
+    "slug": "gravemark-357",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Gravemark .357 (Pistols) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Grekhova",
+    "slug": "grekhova",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Grekhova (Pistols) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "GS Magna",
+    "slug": "gs-magna",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "GS Magna (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Jäger 45",
+    "slug": "jger-45",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Jäger 45 (Pistols) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Krait P68",
+    "slug": "krait-p68",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Krait P68 (Pistols) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Luger",
+    "slug": "luger",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Luger (Pistols) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "M19",
+    "slug": "m19",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "M19 (Pistols) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "M1911",
+    "slug": "m1911",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "M1911 (Pistols) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "M1911/Black Ops",
+    "slug": "m1911black-ops",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "M1911/Black Ops (Pistols) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "M1911/Modern Warfare",
+    "slug": "m1911modern-warfare",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "M1911/Modern Warfare (Pistols) from MW2019 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW2019"
+  },
+  {
+    "name": "Machine Pistol (WWII)",
+    "slug": "machine-pistol-wwii",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Machine Pistol (WWII) (Pistols) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Makarov (weapon)",
+    "slug": "makarov-weapon",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Makarov (weapon) (Pistols) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Mojave .357",
+    "slug": "mojave-357",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Mojave .357 (Pistols) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "P890",
+    "slug": "p890",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "P890 (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Renetti",
+    "slug": "renetti",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Renetti (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Sang 9mm",
+    "slug": "sang-9mm",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Sang 9mm (Pistols) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Stryder .22",
+    "slug": "stryder-22",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Stryder .22 (Pistols) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "TEC-9",
+    "slug": "tec-9",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "TEC-9 (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Tokarev TT-33",
+    "slug": "tokarev-tt-33",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Tokarev TT-33 (Pistols) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "TYR",
+    "slug": "tyr",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "TYR (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "USP .45",
+    "slug": "usp-45",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "USP .45 (Pistols) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Valois Revolver",
+    "slug": "valois-revolver",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Valois Revolver (Pistols) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Velox 5.7",
+    "slug": "velox-57",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Velox 5.7 (Pistols) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Webley",
+    "slug": "webley",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "Webley (Pistols) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "WSP Stinger",
+    "slug": "wsp-stinger",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "WSP Stinger (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "X12",
+    "slug": "x12",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "X12 (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "X16",
+    "slug": "x16",
+    "category": "Pistols",
+    "game": "Call of Duty: Warzone",
+    "description": "X16 (Pistols) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "AK-74u (CW)",
+    "slug": "ak-74u-cw",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "AK-74u (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "AMR9 (Modern Warfare III)",
+    "slug": "amr9-modern-warfare-iii",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "AMR9 (Modern Warfare III) (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "APS Underwater Rifle",
+    "slug": "aps-underwater-rifle",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "APS Underwater Rifle (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Armaguerra 43",
+    "slug": "armaguerra-43",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Armaguerra 43 (SMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "AUG (submachine gun)",
+    "slug": "aug-submachine-gun",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "AUG (submachine gun) (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Bizon",
+    "slug": "bizon",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Bizon (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "C9",
+    "slug": "c9",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "C9 (SMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "Carbon 57",
+    "slug": "carbon-57",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Carbon 57 (SMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "CBRS-3",
+    "slug": "cbrs-3",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "CBRS-3 (SMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "CSG-35",
+    "slug": "csg-35",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "CSG-35 (SMGs) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Dravec 45",
+    "slug": "dravec-45",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Dravec 45 (SMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "FSS Hurricane",
+    "slug": "fss-hurricane",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "FSS Hurricane (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Gremlin",
+    "slug": "gremlin",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Gremlin (SMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "H4 Blixen",
+    "slug": "h4-blixen",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "H4 Blixen (SMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "HRM-9",
+    "slug": "hrm-9",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "HRM-9 (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "ISO",
+    "slug": "iso",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "ISO (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "ISO 45",
+    "slug": "iso-45",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "ISO 45 (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "ISO Nightshade",
+    "slug": "iso-nightshade",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "ISO Nightshade (SMGs) from MW4 pool in Warzone.",
+    "status": "published",
+    "source_game": "MW4"
+  },
+  {
+    "name": "Jackal PDW",
+    "slug": "jackal-pdw",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Jackal PDW (SMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "KF5",
+    "slug": "kf5",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "KF5 (SMGs) from MWIII pool in Warzone.",
+    "status": "published",
+    "source_game": "MWIII"
+  },
+  {
+    "name": "Kiparis",
+    "slug": "kiparis",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Kiparis (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Kogot-7",
+    "slug": "kogot-7",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Kogot-7 (SMGs) from BO7 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO7"
+  },
+  {
+    "name": "Kompakt 92",
+    "slug": "kompakt-92",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Kompakt 92 (SMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "KSP 45",
+    "slug": "ksp-45",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "KSP 45 (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "KSV",
+    "slug": "ksv",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "KSV (SMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "LAPA",
+    "slug": "lapa",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "LAPA (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "LC10",
+    "slug": "lc10",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "LC10 (SMGs) from BO6 pool in Warzone.",
+    "status": "published",
+    "source_game": "BO6"
+  },
+  {
+    "name": "M1928",
+    "slug": "m1928",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "M1928 (SMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "MAC-10",
+    "slug": "mac-10",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "MAC-10 (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  },
+  {
+    "name": "Marco 5",
+    "slug": "marco-5",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Marco 5 (SMGs) from VG pool in Warzone.",
+    "status": "published",
+    "source_game": "VG"
+  },
+  {
+    "name": "Milano 821",
+    "slug": "milano-821",
+    "category": "SMGs",
+    "game": "Call of Duty: Warzone",
+    "description": "Milano 821 (SMGs) from CW pool in Warzone.",
+    "status": "published",
+    "source_game": "CW"
+  }
+]
